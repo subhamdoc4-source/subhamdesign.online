@@ -1471,7 +1471,7 @@ body {
   position: relative;
   width: 100%;
   aspect-ratio: 16 / 9;
-  border-radius: 0 0 13px 13px;
+  border-radius: 13px;
   overflow: hidden;
   border: 1px solid #E2E8F0;
   background: linear-gradient(145deg, #F8FAFC 0%, #EEF6FF 55%, #FEFCE8 100%);
