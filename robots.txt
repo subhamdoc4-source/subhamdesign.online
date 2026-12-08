@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Disallow: /reference/
+Disallow: /BRAND_GUIDELINES.html
+Disallow: /BRAND_GUIDELINES.md
+Disallow: /CONTENT_PLAN.md
+Disallow: /TARGET_STRATEGY.md
+
+Sitemap: https://subhamdesign.online/sitemap.xml
