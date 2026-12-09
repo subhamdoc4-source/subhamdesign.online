@@ -21,24 +21,24 @@
       content="Custom mobile-first websites delivered in 5-7 days with 24/7 booking, Google Sheets sync, and $0/mo lifetime Cloudflare hosting. Free homepage preview first."
     />
     <meta property="og:url" content="https://subhamdesign.online/" />
-    <meta property="og:image" content="https://subhamdesign.online/assets/og-cover.jpg" />
+    <meta property="og:image" content="https://subhamdesign.online/assets/og-logo.png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="Subham Design — Live 2:40 custom website, calendar booking, and Google Sheets demo" />
+    <meta property="og:image:alt" content="Subham Design logo — Sub-Second Custom Websites & Automated Bookings" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Subham Design | Sub-Second Custom Websites &amp; Automated Bookings" />
     <meta
       name="twitter:description"
       content="Custom mobile-first websites in 5-7 days with 24/7 booking, Google Sheets sync, and $0/mo hosting."
     />
-    <meta name="twitter:image" content="https://subhamdesign.online/assets/og-cover.jpg" />
+    <meta name="twitter:image" content="https://subhamdesign.online/assets/og-logo.png" />
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
         "@type": "ProfessionalService",
         "name": "Subham Design",
         "url": "https://subhamdesign.online/",
-        "image": "https://subhamdesign.online/assets/og-cover.jpg",
+        "image": "https://subhamdesign.online/assets/og-logo.png",
         "email": "hi@subhamdesign.online",
         "priceRange": "$500 - $1,500",
         "founder": {
@@ -54,7 +54,7 @@
       href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500;1,9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="styles.css?v=60" />
+    <link rel="stylesheet" href="styles.css?v=61" />
   </head>
   <body>
     <!-- SECTION 1: CENTER-ALIGNED HERO + MINIMAL NAVBAR + 3 GUARANTEES -->
@@ -600,7 +600,7 @@
     </section>
 
     <!-- SECTION 3: REAL CLIENT WORK (ELECTRIC BLUE) -->
-    <section class="showcase" id="work" aria-label="Client Work Showcase" data-work-showcase>
+    <section class="showcase" id="work" aria-label="Client Work Showcase">
       <div class="container">
         <div class="work-block">
           <header class="work-block__header">
@@ -608,61 +608,44 @@
               Real Websites. <span class="underline-yellow">Built to Convert.</span>
             </h2>
             <p class="section-subtitle section-subtitle--light">
-              Click the up or down controls to slide through live client builds and interactive booking systems.
+              Scroll through live client builds and interactive booking systems.
             </p>
           </header>
 
-          <div class="work-stage">
-            <!-- Left Meta Column (Crossfades per slide + circular yellow progress ring) -->
-            <div class="work-meta" data-work-meta>
-              <h3 class="work-meta__title" data-work-title>Axim Technologies</h3>
-              <p class="work-meta__desc" data-work-desc>
-                Enterprise B2B staffing &amp; consulting website built with 24/7 appointment booking and automatic email reminders.
-              </p>
+          <div class="work-list">
+            <!-- Project 1: Axim Technologies -->
+            <div class="work-stage">
+              <div class="work-meta">
+                <h3 class="work-meta__title">Axim Technologies</h3>
+                <p class="work-meta__desc">
+                  Enterprise B2B staffing &amp; consulting website built with 24/7 appointment booking and automatic email reminders.
+                </p>
 
-              <div class="work-meta__bottom">
-                <div class="work-ring" aria-label="Project counter">
-                  <svg viewBox="0 0 68 68" aria-hidden="true">
-                    <circle class="work-ring__track" cx="34" cy="34" r="29" />
-                    <circle
-                      class="work-ring__arc"
-                      data-work-arc
-                      cx="34"
-                      cy="34"
-                      r="29"
-                      stroke-dasharray="182.2"
-                      stroke-dashoffset="121.5"
-                    />
-                  </svg>
-                  <div class="work-ring__num">
-                    <strong data-work-index>1</strong><span>/3</span>
+                <div class="work-meta__bottom">
+                  <div class="work-ring" aria-label="Project 1 of 3">
+                    <svg viewBox="0 0 68 68" aria-hidden="true">
+                      <circle class="work-ring__track" cx="34" cy="34" r="29" />
+                      <circle class="work-ring__arc" cx="34" cy="34" r="29" stroke-dasharray="182.2" stroke-dashoffset="121.5" />
+                    </svg>
+                    <div class="work-ring__num">
+                      <strong>1</strong><span>/3</span>
+                    </div>
                   </div>
+
+                  <a
+                    href="https://aximdigitech.com/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn--primary work-meta__link"
+                  >
+                    <span>Visit Live Site</span>
+                    <span class="btn__arrow" aria-hidden="true">&#8599;</span>
+                  </a>
                 </div>
-
-                <a
-                  href="https://aximdigitech.com/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="btn btn--primary work-meta__link"
-                  data-work-link
-                >
-                  <span>Visit Live Site</span>
-                  <span class="btn__arrow" aria-hidden="true">&#8599;</span>
-                </a>
               </div>
-            </div>
 
-            <!-- Center Stacked Vertical 3-Card Deck + Up/Down Controls Below -->
-            <div class="work-deck-col">
-              <div class="work-stack" aria-live="polite">
-                <div class="work-echo work-echo--top" data-work-echo="top" aria-hidden="true"></div>
-                <div class="work-echo work-echo--bottom" data-work-echo="bottom" aria-hidden="true"></div>
-
-                <article
-                  class="work-slide work-slide--axim is-active"
-                  data-work-slide="0"
-                  aria-label="Axim Technologies project preview"
-                >
+              <div class="work-deck-col">
+                <article class="work-slide work-slide--static work-slide--axim" aria-label="Axim Technologies project preview">
                   <div class="work-slide__frame">
                     <div class="work-slide__bezel">
                       <div class="work-slide__inner">
@@ -681,12 +664,75 @@
                     </div>
                   </div>
                 </article>
+              </div>
 
-                <article
-                  class="work-slide work-slide--petcare is-next"
-                  data-work-slide="1"
-                  aria-label="Snuggly Tales booking demo preview"
-                >
+              <ul class="work-pills" aria-label="Axim Technologies deliverables">
+                <li class="work-pill work-pill--1">
+                  <span class="work-pill__icon work-pill__icon--orange" aria-hidden="true">
+                    <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                      <rect x="3" y="4" width="14" height="12" rx="2.5" />
+                      <path d="M3 8h14" />
+                    </svg>
+                  </span>
+                  <span>24/7 Online Booking</span>
+                </li>
+                <li class="work-pill work-pill--2">
+                  <span class="work-pill__icon work-pill__icon--blue" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <rect x="2.5" y="4.5" width="19" height="15" rx="2.5" />
+                      <path d="m21.5 7-9.5 6-9.5-6" />
+                    </svg>
+                  </span>
+                  <span>Auto Email Reminders</span>
+                </li>
+                <li class="work-pill work-pill--3">
+                  <span class="work-pill__icon work-pill__icon--brand" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none">
+                      <path d="M15 8.5V6a1.5 1.5 0 00-1.5-1.5h-8A1.5 1.5 0 004 6v12a1.5 1.5 0 001.5 1.5h8A1.5 1.5 0 0015 18v-2.5l4.2 3.4a.5.5 0 00.8-.4V5.5a.5.5 0 00-.8-.4L15 8.5z" fill="#00AC47"/>
+                      <path d="M15 12v3.5l4.2 3.4a.5.5 0 00.8-.4V12h-5z" fill="#00832D"/>
+                      <path d="M4 18a1.5 1.5 0 001.5 1.5H10V15H4v3z" fill="#0066DA"/>
+                      <path d="M4 6v3h6V4.5H5.5A1.5 1.5 0 004 6z" fill="#EA4335"/>
+                      <path d="M4 9h6v6H4V9z" fill="#FFBA00"/>
+                    </svg>
+                  </span>
+                  <span>Google Meet / Zoom Links</span>
+                </li>
+              </ul>
+            </div>
+
+            <!-- Project 2: Snuggly Tales -->
+            <div class="work-stage">
+              <div class="work-meta">
+                <h3 class="work-meta__title">Snuggly Tales</h3>
+                <p class="work-meta__desc">
+                  Booking form website where every appointment request links straight to Google Sheets in real time.
+                </p>
+
+                <div class="work-meta__bottom">
+                  <div class="work-ring" aria-label="Project 2 of 3">
+                    <svg viewBox="0 0 68 68" aria-hidden="true">
+                      <circle class="work-ring__track" cx="34" cy="34" r="29" />
+                      <circle class="work-ring__arc" cx="34" cy="34" r="29" stroke-dasharray="182.2" stroke-dashoffset="60.7" />
+                    </svg>
+                    <div class="work-ring__num">
+                      <strong>2</strong><span>/3</span>
+                    </div>
+                  </div>
+
+                  <a
+                    href="https://petcare.subhamdesign.online/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn--primary work-meta__link"
+                  >
+                    <span>Visit Live Site</span>
+                    <span class="btn__arrow" aria-hidden="true">&#8599;</span>
+                  </a>
+                </div>
+              </div>
+
+              <div class="work-deck-col">
+                <article class="work-slide work-slide--static work-slide--petcare" aria-label="Snuggly Tales booking demo preview">
                   <div class="work-slide__frame">
                     <div class="work-slide__bezel">
                       <div class="work-slide__inner">
@@ -705,12 +751,74 @@
                     </div>
                   </div>
                 </article>
+              </div>
 
-                <article
-                  class="work-slide work-slide--proactive is-prev"
-                  data-work-slide="2"
-                  aria-label="Proactive Power project preview"
-                >
+              <ul class="work-pills" aria-label="Snuggly Tales deliverables">
+                <li class="work-pill work-pill--1">
+                  <span class="work-pill__icon work-pill__icon--orange" aria-hidden="true">
+                    <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                      <rect x="3" y="4" width="14" height="12" rx="2.5" />
+                      <path d="M3 8h14" />
+                    </svg>
+                  </span>
+                  <span>Smart Booking Form</span>
+                </li>
+                <li class="work-pill work-pill--2">
+                  <span class="work-pill__icon work-pill__icon--sheets" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none">
+                      <path d="M6 2.5h8.5L19 7v14.5a1.5 1.5 0 01-1.5 1.5H6a1.5 1.5 0 01-1.5-1.5v-17A1.5 1.5 0 016 2.5z" fill="#0F9D58"/>
+                      <path d="M14.5 2.5V7H19l-4.5-4.5z" fill="#0B8043"/>
+                      <rect x="7.5" y="10.5" width="9" height="7" rx="0.6" stroke="#FFFFFF" stroke-width="1.3"/>
+                      <path d="M7.5 14h9M12 10.5v7" stroke="#FFFFFF" stroke-width="1.3"/>
+                    </svg>
+                  </span>
+                  <span>Live Google Sheets Sync</span>
+                </li>
+                <li class="work-pill work-pill--3">
+                  <span class="work-pill__icon work-pill__icon--purple" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <rect x="6" y="2.5" width="12" height="19" rx="2.5" />
+                      <path d="M11 18h2" />
+                    </svg>
+                  </span>
+                  <span>Mobile-Friendly Design</span>
+                </li>
+              </ul>
+            </div>
+
+            <!-- Project 3: Proactive Power -->
+            <div class="work-stage">
+              <div class="work-meta">
+                <h3 class="work-meta__title">Proactive Power</h3>
+                <p class="work-meta__desc">
+                  Mobile-first service site featuring clean local search structure, 1-click Google Maps navigation, and direct WhatsApp integration.
+                </p>
+
+                <div class="work-meta__bottom">
+                  <div class="work-ring" aria-label="Project 3 of 3">
+                    <svg viewBox="0 0 68 68" aria-hidden="true">
+                      <circle class="work-ring__track" cx="34" cy="34" r="29" />
+                      <circle class="work-ring__arc" cx="34" cy="34" r="29" stroke-dasharray="182.2" stroke-dashoffset="0" />
+                    </svg>
+                    <div class="work-ring__num">
+                      <strong>3</strong><span>/3</span>
+                    </div>
+                  </div>
+
+                  <a
+                    href="https://proactiveindia.co/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn--primary work-meta__link"
+                  >
+                    <span>Visit Live Site</span>
+                    <span class="btn__arrow" aria-hidden="true">&#8599;</span>
+                  </a>
+                </div>
+              </div>
+
+              <div class="work-deck-col">
+                <article class="work-slide work-slide--static work-slide--proactive" aria-label="Proactive Power project preview">
                   <div class="work-slide__frame">
                     <div class="work-slide__bezel">
                       <div class="work-slide__inner">
@@ -731,71 +839,36 @@
                 </article>
               </div>
 
-              <!-- Bottom Slide Up / Down Controls -->
-              <div class="work-controls" aria-label="Project stack navigation">
-                <button
-                  type="button"
-                  class="work-nav-btn"
-                  data-work-prev
-                  aria-label="Slide card up to previous project"
-                >
-                  <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <path d="M10 15V5M5 9.5L10 4.5l5 5" />
-                  </svg>
-                </button>
-
-                <div class="work-dots" role="tablist" aria-label="Choose project slide">
-                  <button type="button" class="work-dot is-active" data-work-dot="0" aria-label="Show project 1: Axim Technologies"></button>
-                  <button type="button" class="work-dot" data-work-dot="1" aria-label="Show project 2: Snuggly Tales"></button>
-                  <button type="button" class="work-dot" data-work-dot="2" aria-label="Show project 3: Proactive Power"></button>
-                </div>
-
-                <button
-                  type="button"
-                  class="work-nav-btn"
-                  data-work-next
-                  aria-label="Slide card down to next project"
-                >
-                  <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <path d="M10 5v10M5 10.5l5 5 5-5" />
-                  </svg>
-                </button>
-              </div>
+              <ul class="work-pills" aria-label="Proactive Power deliverables">
+                <li class="work-pill work-pill--1">
+                  <span class="work-pill__icon work-pill__icon--orange" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <rect x="6" y="2.5" width="12" height="19" rx="2.5" />
+                      <path d="M11 18h2" />
+                    </svg>
+                  </span>
+                  <span>Mobile-First Service Site</span>
+                </li>
+                <li class="work-pill work-pill--2">
+                  <span class="work-pill__icon work-pill__icon--brand" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none">
+                      <path d="M12 2.5a6.5 6.5 0 00-6.5 6.5c0 4.6 6.5 12.5 6.5 12.5S18.5 13.6 18.5 9A6.5 6.5 0 0012 2.5z" fill="#EA4335"/>
+                      <path d="M12 2.5a6.5 6.5 0 016.5 6.5c0 1.4-.6 3-1.4 4.5L12 9V2.5z" fill="#4285F4"/>
+                      <path d="M12 9l-5.1 4.5C7.9 15.6 12 21.5 12 21.5V9z" fill="#34A853"/>
+                      <path d="M12 9l5.1 4.5A16 16 0 0112 21.5V9z" fill="#FBBC04"/>
+                      <circle cx="12" cy="9" r="2.4" fill="#FFFFFF"/>
+                    </svg>
+                  </span>
+                  <span>1-Click Google Maps</span>
+                </li>
+                <li class="work-pill work-pill--3">
+                  <span class="work-pill__icon work-pill__icon--whatsapp" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.51 2 2 6.46 2 11.96c0 1.95.56 3.76 1.53 5.3L2 22l4.88-1.48a10.02 10.02 0 0 0 5.16 1.41C17.57 21.93 22 17.46 22 11.96 22 6.46 17.57 2 12.04 2zm5.58 14.07c-.24.66-1.36 1.26-1.88 1.33-.48.07-1.08.1-1.75-.11-.4-.13-.92-.3-1.58-.59-2.77-1.19-4.58-3.98-4.72-4.16-.14-.18-1.13-1.5-1.13-2.86 0-1.36.71-2.03.96-2.3.25-.27.55-.34.73-.34.18 0 .37 0 .53.01.17.01.4-.07.63.48.24.57.82 1.99.89 2.13.07.15.12.32.02.51-.09.18-.14.3-.28.46-.14.17-.3.37-.43.5-.14.14-.29.29-.12.57.16.28.73 1.2 1.57 1.95 1.08.96 1.99 1.26 2.27 1.4.28.14.44.12.6-.07.17-.18.7-.81.89-1.09.18-.28.37-.23.62-.14.25.09 1.61.76 1.88.9.28.14.46.21.53.32.07.11.07.66-.17 1.32z" /></svg>
+                  </span>
+                  <span>WhatsApp Integration</span>
+                </li>
+              </ul>
             </div>
-
-            <!-- Right Column: 3 Staggered White Feature Pills -->
-            <ul class="work-pills" data-work-pills aria-label="Project deliverables">
-              <li class="work-pill work-pill--1">
-                <span class="work-pill__icon work-pill__icon--orange" data-work-icon="0" aria-hidden="true">
-                  <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
-                    <rect x="3" y="4" width="14" height="12" rx="2.5" />
-                    <path d="M3 8h14" />
-                  </svg>
-                </span>
-                <span data-work-pill="0">24/7 Online Booking</span>
-              </li>
-              <li class="work-pill work-pill--2">
-                <span class="work-pill__icon work-pill__icon--blue" data-work-icon="1" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <rect x="2.5" y="4.5" width="19" height="15" rx="2.5" />
-                    <path d="m21.5 7-9.5 6-9.5-6" />
-                  </svg>
-                </span>
-                <span data-work-pill="1">Auto Email Reminders</span>
-              </li>
-              <li class="work-pill work-pill--3">
-                <span class="work-pill__icon work-pill__icon--brand" data-work-icon="2" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" fill="none">
-                    <path d="M15 8.5V6a1.5 1.5 0 00-1.5-1.5h-8A1.5 1.5 0 004 6v12a1.5 1.5 0 001.5 1.5h8A1.5 1.5 0 0015 18v-2.5l4.2 3.4a.5.5 0 00.8-.4V5.5a.5.5 0 00-.8-.4L15 8.5z" fill="#00AC47"/>
-                    <path d="M15 12v3.5l4.2 3.4a.5.5 0 00.8-.4V12h-5z" fill="#00832D"/>
-                    <path d="M4 18a1.5 1.5 0 001.5 1.5H10V15H4v3z" fill="#0066DA"/>
-                    <path d="M4 6v3h6V4.5H5.5A1.5 1.5 0 004 6z" fill="#EA4335"/>
-                    <path d="M4 9h6v6H4V9z" fill="#FFBA00"/>
-                  </svg>
-                </span>
-                <span data-work-pill="2">Google Meet / Zoom Links</span>
-              </li>
-            </ul>
           </div>
         </div>
       </div>
