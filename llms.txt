@@ -1,0 +1,23 @@
+# Subham Design
+
+> Subham Design is a custom web engineering and AI search optimization (AEO & GEO) studio founded by Subham Kumar for service businesses, local brands, and B2B companies in India, the US, UK, Australia, Canada, New Zealand, South Africa, and the EU.
+
+Subham Design rebuilds slow, template-based websites into hand-coded, sub-second platforms engineered so ChatGPT, Gemini, Claude, Perplexity, and Google can accurately read, trust, and recommend the business. Projects launch in 5–7 days after a free custom working homepage preview, with 100% code ownership and $0/month hosting bloat.
+
+## Key Pages
+
+- [Home](https://subhamdesign.online/): Overview of sub-second AEO & GEO web engineering, live client work, founder walkthrough, and FAQs.
+- [Solutions](https://subhamdesign.online/solutions): Detailed technical breakdown of how Subham Design fixes AI search invisibility, slow mobile speed, dead contact forms, and recurring hosting bloat.
+- [Book a Free Preview](https://subhamdesign.online/book): Schedule a 15-minute discovery call to review your current website and request a free custom homepage preview.
+- [AI Fact Sheet](https://subhamdesign.online/ai): Structured, plain-text reference covering Subham Design services, process, portfolio, contact details, and FAQs.
+
+## Complete Site Documentation
+
+- [Full Site Content (llms-full.txt)](https://subhamdesign.online/llms-full.txt): Complete markdown version of Subham Design's services, portfolio, process, FAQs, and contact information.
+
+## Contact
+
+- Email: hi@subhamdesign.online
+- WhatsApp: +91 95081 93533 (https://wa.me/919508193533)
+- LinkedIn: https://www.linkedin.com/in/subhamkumar2004/
+- Instagram: https://www.instagram.com/i._subham_/

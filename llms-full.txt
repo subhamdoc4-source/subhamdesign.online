@@ -1,0 +1,89 @@
+# Subham Design — Complete Site Content
+
+> Subham Design is a custom web engineering and AI search optimization (AEO & GEO) studio founded by Subham Kumar for service businesses, local brands, and B2B companies across India, the US, Australia, the UK, Canada, New Zealand, South Africa, and the EU.
+
+- Website: https://subhamdesign.online/
+- Brand Name: Subham Design (`sd.`)
+- Founder: Subham Kumar
+- Email: hi@subhamdesign.online
+- WhatsApp: +91 95081 93533 (https://wa.me/919508193533)
+- LinkedIn: https://www.linkedin.com/in/subhamkumar2004/
+- Instagram: https://www.instagram.com/i._subham_/
+- Launch Timeline: 5–7 days
+- Payment Methods: Stripe, Wise, Razorpay / UPI
+
+---
+
+## 1. About Subham Design
+
+Subham Design rebuilds slow, invisible websites into hand-coded, sub-second platforms engineered for Answer Engine Optimization (AEO) and Generative Engine Optimization (GEO). Every site is built directly with clean semantic HTML, CSS, and vanilla JavaScript—without WordPress, Wix, Webflow, or plugin bloat—so AI assistants (ChatGPT, Claude, Perplexity, Gemini) and search engines (Google, Bing) can read, verify, and recommend the business accurately.
+
+Clients start with a 15-minute discovery call or WhatsApp chat and receive a 100% free working custom homepage preview before paying anything. Once approved, full websites launch in 5–7 days with 100% code and domain ownership.
+
+---
+
+## 2. Core Services & Technical Solutions
+
+### A. AI Search & Technical SEO (AEO & GEO)
+- Dedicated `/llms.txt` and `/llms-full.txt` files listing services, locations, and booking links for AI crawlers.
+- Answer-first page copy so LLMs extract accurate business facts without guessing.
+- `ProfessionalService`, `Service`, `CreativeWork`, `BreadcrumbList`, and `FAQPage` JSON-LD schema with verified `areaServed` regions.
+- Aligned `sitemap.xml`, `robots.txt` (explicitly allowing GPTBot, OAI-SearchBot, ChatGPT-User, ClaudeBot, PerplexityBot, Google-Extended, etc.), and non-www canonicals.
+- Custom on-brand `404` error page returning real HTTP 404 status.
+- Compressed 1200×630 Open Graph and Twitter Card previews for WhatsApp, LinkedIn, and X.
+
+### B. Fast Loading & Full Ownership
+- **Sub-Second Mobile-First Speed:** Hand-coded HTML/CSS/JS with zero plugin bloat and no render-blocking scripts, loading under 1 second on 4G mobile connections (0.6s LCP benchmarks).
+- **Compressed Images & Zero Layout Shift:** WebP compression cutting image weight by 90%+ (e.g., 5.0 MB to 50 KB), explicit `width` and `height` attributes for `0.00` CLS, and lazy loading below the fold.
+- **100% Code Ownership & Clean Architecture:** Modular source code delivered directly to the client with zero proprietary lock-in or fragile plugins.
+- **Custom Design — Zero Templates:** Bespoke layouts tailored to each business across B2B Tech, Wellness, Hospitality, and Local Services.
+
+### C. Leads & Easy Booking
+- **Contact Forms to Google Sheets:** Direct Google Sheets sync saving every inquiry's name, email, and message instantly, with instant email alerts and client confirmation—zero paid CRM subscriptions required.
+- **24/7 Instant Call Booking:** Cal.com booking calendar that auto-creates a Google Meet or Zoom link in the client's timezone.
+- **Mobile-Friendly on Every Screen:** Thumb-friendly navigation, zero horizontal overflow, and visible CTAs on mobile.
+- **One-Click WhatsApp Chat:** Opens a pre-filled WhatsApp chat directly to the business phone number.
+
+### D. Hosting & Zero-Bloat Launch
+- Deployed on Cloudflare, Vercel, or Netlify global edge networks.
+- Free automatic SSL & DDoS protection with zero database attack surface.
+- 99.99% uptime with $0/month server maintenance bloat.
+
+---
+
+## 3. Process & Pricing Approach
+
+1. **Discovery Call or WhatsApp Chat:** 15-minute review of your current site, speed bottlenecks, and lead flow.
+2. **Free Custom Homepage Preview:** Subham Kumar builds a working custom homepage preview before you commit or pay a dollar.
+3. **Full Build & Launch (5–7 Days):** Complete multi-page build, AEO/GEO setup, booking/form integrations, and edge deployment.
+4. **Pricing Approach:** Custom-quoted per project scope with no recurring monthly agency retainers or hosting fees; payments accepted via Stripe, Wise, and Razorpay / UPI.
+
+---
+
+## 4. Client Work & Live Demos
+
+- **Axim Technologies** (`https://aximdigitech.com/`): Enterprise B2B technology website rebuilt for sub-second speed, mobile UX, and AI discoverability.
+- **Proactive Power** (`https://proactivepower.in/`): Local power and electrical service website engineered for fast mobile load and direct lead capture.
+- **Snuggly Tales** (`https://snugglytales.vercel.app/`): Pet care booking demo with automated appointment scheduling and responsive design.
+- **Laila's Cafe** (`https://lailas-cafe.vercel.app/`): Local cafe in Manali demo with mobile-first menu and direct WhatsApp/booking flow.
+- **The Goodmen** (`https://thegoodmen.vercel.app/`): Manali cafe, stay, and bike rentals demo website.
+- **Lumina Aura** (`https://lumina-aura-zeta.vercel.app/`): Local photography studio editorial showcase demo.
+
+---
+
+## 5. Frequently Asked Questions
+
+**What are AEO & GEO, and how do they get my business recommended by AI?**
+AEO (Answer Engine Optimization) and GEO (Generative Engine Optimization) structure your website with clean semantic HTML, JSON-LD schema, and `llms.txt`. When buyers ask ChatGPT, Gemini, Claude, or Perplexity who to hire, AI tools can read your services and recommend your business by name.
+
+**Can you upgrade my existing website without losing my Google rankings?**
+Yes. Subham Design keeps your existing domain and URL structure intact while rebuilding the frontend for sub-second mobile speed, clean Google indexing, and AI readability—protecting current traffic while adding AI search visibility.
+
+**Are there any ongoing monthly fees for hosting or booking automation?**
+No. Clean custom-coded sites deploy on fast global edge servers (Cloudflare, Vercel, Netlify) with automatic SSL security and zero monthly hosting bills. Booking calendars, email alerts, WhatsApp links, and Google Sheets sync run directly through your own accounts.
+
+**How do I update text, offers, or photos later without WordPress?**
+You own 100% of the clean source code with zero platform lock-in. You can send a quick message for rapid updates, or have a lightweight editor wired in if you publish frequent changes.
+
+**How do we get started, and what if I don't like the initial preview?**
+After a quick 15-minute call or WhatsApp chat, Subham Kumar creates a 100% free custom homepage preview. Only once you love the direction do projects move forward (supporting Stripe, Wise, and Razorpay / UPI) and launch in 5–7 days.
