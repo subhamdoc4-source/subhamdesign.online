@@ -47,7 +47,7 @@ Clients start with a 15-minute discovery call or WhatsApp chat and receive a 100
 ### D. Hosting & Zero-Bloat Launch
 - Deployed on Cloudflare, Vercel, or Netlify global edge networks.
 - Free automatic SSL & DDoS protection with zero database attack surface.
-- No monthly hosting fee from us. Domain renewal is separate.
+- Free hosting included on Cloudflare's global edge network (domain renewal is separate).
 
 ---
 
@@ -80,7 +80,7 @@ AEO (Answer Engine Optimization) and GEO (Generative Engine Optimization) struct
 Yes. Subham Design keeps your existing domain and URL structure intact while rebuilding the frontend for fast mobile speed, clean Google indexing, and AI readability.
 
 **Are there any ongoing monthly fees for hosting or booking automation?**
-There is no monthly hosting fee from us. Domain renewal is separate. Booking calendars, email alerts, WhatsApp links, and Google Sheets sync run directly through your own accounts.
+Hosting is free—we deploy your site on Cloudflare's global edge network with automatic SSL security. Domain renewal is separate. Booking calendars, email alerts, WhatsApp links, and Google Sheets sync run directly through your own accounts.
 
 **How do I update text, offers, or photos later without WordPress?**
 You own 100% of the clean source code with zero platform lock-in. You can send a quick message for rapid updates, or have a lightweight editor wired in if you publish frequent changes.
