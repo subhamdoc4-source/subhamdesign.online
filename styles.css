@@ -647,6 +647,15 @@ body {
   visibility: hidden;
 }
 
+.typewriter-text::after {
+  content: "|";
+  color: var(--accent-yellow);
+  font-weight: 400;
+  margin-left: 3px;
+  display: inline-block;
+  animation: blinkCursor 0.8s infinite;
+}
+
 .typewriter-cursor {
   color: var(--accent-yellow);
   font-weight: 400;

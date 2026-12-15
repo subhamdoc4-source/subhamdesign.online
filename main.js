@@ -283,10 +283,10 @@ document.addEventListener("DOMContentLoaded", () => {
   const typewriterElement = document.querySelector(".typewriter-text");
   if (typewriterElement) {
     const words = [
-      "Show Up on ChatGPT.",
-      "Get Cited by Gemini.",
-      "Rank on Google.",
-      "Load in Under 1s.",
+      "Can Actually Read.",
+      "Trust & Parse.",
+      "Load Fast on Mobile.",
+      "Convert Visitors.",
     ];
     let wordIndex = 0;
     let charIndex = words[0].length;
@@ -1079,7 +1079,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
     const queryText = "Tell me about subhamdesign.online.";
     const introText =
-      "Subham Design (subhamdesign.online) builds fast, AI-ready websites that rank on Google and get recommended by AI.";
+      "Subham Design (subhamdesign.online) builds fast, custom-coded websites structured so AI tools can read your services, contact details, and booking link accurately.";
     const b2Text = "You can reach Subham directly at";
     const query2Text = "I would like to schedule a call with them.";
     const intro2Text = "Sure, here is their ";

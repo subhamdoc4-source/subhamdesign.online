@@ -16,7 +16,7 @@
 
 ## 1. About Subham Design
 
-Subham Design rebuilds slow, invisible websites into hand-coded, sub-second platforms engineered for Answer Engine Optimization (AEO) and Generative Engine Optimization (GEO). Every site is built directly with clean semantic HTML, CSS, and vanilla JavaScript—without WordPress, Wix, Webflow, or plugin bloat—so AI assistants (ChatGPT, Claude, Perplexity, Gemini) and search engines (Google, Bing) can read, verify, and recommend the business accurately.
+Subham Design rebuilds slow, template-based websites into hand-coded, fast platforms engineered for Answer Engine Optimization (AEO) and Generative Engine Optimization (GEO). Every site is built directly with clean semantic HTML, CSS, and vanilla JavaScript—without WordPress, Wix, Webflow, or plugin bloat—so AI assistants (ChatGPT, Claude, Perplexity, Gemini) and search engines (Google, Bing) can read your services, contact details, and booking link accurately. We make sure AI tools can read your business correctly. We don't promise recommendations; nobody can.
 
 Clients start with a 15-minute discovery call or WhatsApp chat and receive a 100% free working custom homepage preview before paying anything. Once approved, full websites launch in 5–7 days with 100% code and domain ownership.
 
@@ -33,8 +33,8 @@ Clients start with a 15-minute discovery call or WhatsApp chat and receive a 100
 - Compressed 1200×630 Open Graph and Twitter Card previews for WhatsApp, LinkedIn, and X.
 
 ### B. Fast Loading & Full Ownership
-- **Sub-Second Mobile-First Speed:** Hand-coded HTML/CSS/JS with zero plugin bloat and no render-blocking scripts, loading under 1 second on 4G mobile connections (0.6s LCP benchmarks).
-- **Compressed Images & Zero Layout Shift:** WebP compression cutting image weight by 90%+ (e.g., 5.0 MB to 50 KB), explicit `width` and `height` attributes for `0.00` CLS, and lazy loading below the fold.
+- **Fast Mobile-First Speed:** Hand-coded HTML/CSS/JS with zero plugin bloat and no render-blocking scripts, targeting under 1 second on a throttled 4G test (report shared with every site).
+- **Compressed Images & Low Layout Shift:** WebP compression cutting image weight by 90%+ (e.g., 5.0 MB to 50 KB), explicit `width` and `height` attributes for layout shift under 0.1, and lazy loading below the fold.
 - **100% Code Ownership & Clean Architecture:** Modular source code delivered directly to the client with zero proprietary lock-in or fragile plugins.
 - **Custom Design — Zero Templates:** Bespoke layouts tailored to each business across B2B Tech, Wellness, Hospitality, and Local Services.
 
@@ -47,7 +47,7 @@ Clients start with a 15-minute discovery call or WhatsApp chat and receive a 100
 ### D. Hosting & Zero-Bloat Launch
 - Deployed on Cloudflare, Vercel, or Netlify global edge networks.
 - Free automatic SSL & DDoS protection with zero database attack surface.
-- 99.99% uptime with $0/month server maintenance bloat.
+- No monthly hosting fee from us. Domain renewal is separate.
 
 ---
 
@@ -62,7 +62,7 @@ Clients start with a 15-minute discovery call or WhatsApp chat and receive a 100
 
 ## 4. Client Work & Live Demos
 
-- **Axim Technologies** (`https://aximdigitech.com/`): Enterprise B2B technology website rebuilt for sub-second speed, mobile UX, and AI discoverability.
+- **Axim Technologies** (`https://aximdigitech.com/`): Enterprise B2B technology website rebuilt for fast mobile speed, clean UX, and AI-readable structure.
 - **Proactive Power** (`https://proactivepower.in/`): Local power and electrical service website engineered for fast mobile load and direct lead capture.
 - **Snuggly Tales** (`https://snugglytales.vercel.app/`): Pet care booking demo with automated appointment scheduling and responsive design.
 - **Laila's Cafe** (`https://lailas-cafe.vercel.app/`): Local cafe in Manali demo with mobile-first menu and direct WhatsApp/booking flow.
@@ -73,14 +73,14 @@ Clients start with a 15-minute discovery call or WhatsApp chat and receive a 100
 
 ## 5. Frequently Asked Questions
 
-**What are AEO & GEO, and how do they get my business recommended by AI?**
-AEO (Answer Engine Optimization) and GEO (Generative Engine Optimization) structure your website with clean semantic HTML, JSON-LD schema, and `llms.txt`. When buyers ask ChatGPT, Gemini, Claude, or Perplexity who to hire, AI tools can read your services and recommend your business by name.
+**What are AEO & GEO, and how do they help AI tools read my business?**
+AEO (Answer Engine Optimization) and GEO (Generative Engine Optimization) structure your website with clean semantic HTML, JSON-LD schema, and `llms.txt` so AI tools can read your services and contact details accurately. Whether a tool recommends you also depends on outside signals like reviews and mentions, which we help you set up but can't control.
 
 **Can you upgrade my existing website without losing my Google rankings?**
-Yes. Subham Design keeps your existing domain and URL structure intact while rebuilding the frontend for sub-second mobile speed, clean Google indexing, and AI readability—protecting current traffic while adding AI search visibility.
+Yes. Subham Design keeps your existing domain and URL structure intact while rebuilding the frontend for fast mobile speed, clean Google indexing, and AI readability.
 
 **Are there any ongoing monthly fees for hosting or booking automation?**
-No. Clean custom-coded sites deploy on fast global edge servers (Cloudflare, Vercel, Netlify) with automatic SSL security and zero monthly hosting bills. Booking calendars, email alerts, WhatsApp links, and Google Sheets sync run directly through your own accounts.
+There is no monthly hosting fee from us. Domain renewal is separate. Booking calendars, email alerts, WhatsApp links, and Google Sheets sync run directly through your own accounts.
 
 **How do I update text, offers, or photos later without WordPress?**
 You own 100% of the clean source code with zero platform lock-in. You can send a quick message for rapid updates, or have a lightweight editor wired in if you publish frequent changes.
