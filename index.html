@@ -3,10 +3,10 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Subham Design | Sub-Second Custom Websites &amp; Automated Bookings</title>
+    <title>Subham Design | Sub-Second Websites Engineered for AEO &amp; GEO</title>
     <meta
       name="description"
-      content="Replace slow templates with a custom sub-second website in 5-7 days. Built-in 24/7 bookings, instant Google Sheets lead capture, and $0/mo lifetime Cloudflare hosting. Free homepage preview first."
+      content="We rebuild slow, invisible websites into sub-second platforms engineered for AEO &amp; GEO—so ChatGPT, Gemini, Claude, and Google can read, trust, and recommend your business."
     />
     <meta name="robots" content="index, follow" />
     <meta name="author" content="Subham Kumar" />
@@ -15,22 +15,22 @@
     <link rel="icon" type="image/svg+xml" href="assets/favicon.svg?v=2" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Subham Design" />
-    <meta property="og:title" content="Subham Design | Sub-Second Custom Websites &amp; Automated Bookings" />
+    <meta property="og:title" content="Subham Design | Sub-Second Websites Engineered for AEO &amp; GEO" />
     <meta
       property="og:description"
-      content="Custom mobile-first websites delivered in 5-7 days with 24/7 booking, Google Sheets sync, and $0/mo lifetime Cloudflare hosting. Free homepage preview first."
+      content="Sub-second websites engineered for AEO &amp; GEO so ChatGPT, Gemini, Claude, and Google can read and recommend your business. Free custom homepage preview first."
     />
     <meta property="og:url" content="https://www.subhamdesign.online/" />
     <meta property="og:image" content="https://www.subhamdesign.online/assets/og-cover.jpg?v=2" />
     <meta property="og:image:type" content="image/jpeg" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="Subham Design logo — Sub-Second Custom Websites &amp; Automated Bookings" />
+    <meta property="og:image:alt" content="Subham Design — Sub-Second Websites Engineered for AEO &amp; GEO" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Subham Design | Sub-Second Custom Websites &amp; Automated Bookings" />
+    <meta name="twitter:title" content="Subham Design | Sub-Second Websites Engineered for AEO &amp; GEO" />
     <meta
       name="twitter:description"
-      content="Custom mobile-first websites in 5-7 days with 24/7 booking, Google Sheets sync, and $0/mo hosting."
+      content="Sub-second websites engineered for AEO &amp; GEO so ChatGPT, Gemini, Claude, and Google can read and recommend your business."
     />
     <meta name="twitter:image" content="https://www.subhamdesign.online/assets/og-cover.jpg?v=2" />
     <script type="application/ld+json">
@@ -41,23 +41,28 @@
         "url": "https://www.subhamdesign.online/",
         "image": "https://www.subhamdesign.online/assets/og-cover.jpg?v=2",
         "email": "hi@subhamdesign.online",
-        "priceRange": "$500 - $1,500",
         "founder": {
           "@type": "Person",
           "name": "Subham Kumar"
         },
-        "areaServed": ["US", "AU", "GB", "CA", "NZ", "ZA", "EU"]
+        "areaServed": ["IN", "US", "AU", "GB", "CA", "NZ", "ZA", "EU"]
       }
     </script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500;1,9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500;1,9..144,600&family=Inter:wght@800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="styles.css?v=61" />
+    <link rel="stylesheet" href="styles.css?v=62" />
   </head>
   <body>
+    <!-- INTRO PRELOADER -->
+    <div id="loader" aria-hidden="true">
+      <div id="wm"></div>
+      <canvas id="fx"></canvas>
+      <div id="dot"><i class="e l"></i><i class="e r"></i><i class="m"></i></div>
+    </div>
     <!-- SECTION 1: CENTER-ALIGNED HERO + MINIMAL NAVBAR + 3 GUARANTEES -->
     <section class="hero" aria-label="Hero Section">
       <!-- Simple Sky-Cloud Backdrop -->
@@ -74,469 +79,1099 @@
           </a>
 
           <nav class="nav__links" aria-label="Primary Navigation">
-            <a href="#what-you-get">What You Get</a>
-            <a href="#meet-subham">Meet Subham</a>
+            <a href="solutions.html">Solutions</a>
             <a href="#work">Work</a>
-            <a href="#pricing-faq">Pricing &amp; FAQ</a>
+            <a href="#meet-subham">Meet Subham</a>
+            <a href="#faq">FAQ</a>
           </nav>
 
-          <a href="book.html" class="btn btn--nav">
-            <span>Free Preview</span>
-            <span class="btn__arrow" aria-hidden="true">&rarr;</span>
-          </a>
+          <div class="nav__actions">
+            <a href="book.html" class="btn btn--nav">
+              <span>Free Preview</span>
+              <span class="btn__arrow" aria-hidden="true">&rarr;</span>
+            </a>
+            <button
+              type="button"
+              class="nav__toggle"
+              aria-label="Toggle navigation menu"
+              aria-expanded="false"
+              aria-controls="mobile-nav-menu"
+              data-nav-toggle
+            >
+              <span></span>
+              <span></span>
+              <span></span>
+            </button>
+          </div>
         </header>
 
-        <!-- Center-Aligned Hero Stage (No Portrait Image) -->
+        <nav class="nav__mobile-menu" id="mobile-nav-menu" aria-label="Mobile Navigation" data-mobile-menu hidden>
+          <a href="solutions.html">Solutions</a>
+          <a href="#work">Work</a>
+          <a href="#meet-subham">Meet Subham</a>
+          <a href="#faq">FAQ</a>
+        </nav>
+
+        <!-- Center-Aligned Hero Stage + Floating 3D Glass AI Clusters -->
         <div class="hero__stage">
+          <div class="hero__floats" aria-hidden="true">
+            <!-- Left Cluster: ChatGPT + Unified Google Search -> AI Recommendation Glass Card -->
+            <div class="hero__cluster hero__cluster--left">
+              <div class="glass-tile glass-tile--chatgpt">
+                <div class="glass-tile__icon">
+                  <svg viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M22.28 9.82a5.98 5.98 0 0 0-.52-4.91 6.05 6.05 0 0 0-6.51-2.9A6.07 6.07 0 0 0 4.98 4.18a5.98 5.98 0 0 0-4 2.9 6.05 6.05 0 0 0 .74 7.1 5.98 5.98 0 0 0 .51 4.91 6.05 6.05 0 0 0 6.51 2.9A5.98 5.98 0 0 0 13.26 24a6.06 6.06 0 0 0 5.77-4.21 5.99 5.99 0 0 0 4-2.9 6.06 6.06 0 0 0-.75-7.07zM13.26 22.43a4.48 4.48 0 0 1-2.88-1.04l.14-.08 4.78-2.76a.8.8 0 0 0 .39-.68v-6.74l2.02 1.17a.07.07 0 0 1 .04.05v5.58a4.5 4.5 0 0 1-4.49 4.5zm-9.66-4.13a4.47 4.47 0 0 1-.54-3.01l.14.08 4.78 2.76a.77.77 0 0 0 .78 0l5.84-3.37v2.33a.08.08 0 0 1-.03.06l-4.84 2.79a4.5 4.5 0 0 1-6.13-1.64zM2.34 7.9a4.49 4.49 0 0 1 2.37-1.97V11.6a.77.77 0 0 0 .39.68l5.81 3.35-2.02 1.17a.08.08 0 0 1-.07 0L4 14.01A4.5 4.5 0 0 1 2.34 7.9zm16.6 3.86L13.1 8.36l2.02-1.16a.08.08 0 0 1 .07 0l4.84 2.79a4.49 4.49 0 0 1-.68 8.1v-5.67a.79.79 0 0 0-.41-.66zm2.01-3.02l-.14-.09-4.77-2.78a.78.78 0 0 0-.79 0L9.41 9.23V6.9a.07.07 0 0 1 .03-.06l4.83-2.79a4.5 4.5 0 0 1 6.68 4.66zM8.31 12.86l-2.02-1.16a.08.08 0 0 1-.04-.06V6.07a4.5 4.5 0 0 1 7.38-3.45l-.14.08-4.78 2.76a.8.8 0 0 0-.39.68v6.72zm1.1-2.37l2.6-1.5 2.6 1.5v3l-2.6 1.5-2.6-1.5v-3z"/>
+                  </svg>
+                </div>
+                <span class="glass-tile__label">ChatGPT</span>
+              </div>
+
+              <div class="glass-search-card">
+                <div class="glass-search-card__bar">
+                  <svg class="glass-pill__g" viewBox="0 0 24 24">
+                    <path fill="#4285F4" d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.665-5.17 3.665-9.17Z"/>
+                    <path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.05c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.11-6.72-4.96H1.29v3.14C3.26 21.3 7.31 24 12 24Z"/>
+                    <path fill="#FBBC05" d="M5.28 14.24c-.24-.72-.38-1.49-.38-2.24s.14-1.52.38-2.24V6.62H1.29C.47 8.24 0 10.06 0 12s.47 3.76 1.29 5.38l3.99-3.14Z"/>
+                    <path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.31 0 3.26 2.7 1.29 6.62l3.99 3.14c.95-2.85 3.6-4.96 6.72-4.96Z"/>
+                  </svg>
+                  <span class="glass-pill__text">best service near me</span>
+                  <svg class="glass-pill__mag" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+                    <circle cx="11" cy="11" r="7" />
+                    <path d="M20 20l-3.5-3.5" />
+                  </svg>
+                </div>
+                <div class="glass-search-card__result">
+                  <svg class="glass-pill__sparkle" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M12 2L14.4 9.6L22 12L14.4 14.4L12 22L9.6 14.4L2 12L9.6 9.6L12 2Z" />
+                  </svg>
+                  <span class="glass-pill__badge-text">Recommended by AI</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right Cluster: Gemini + Claude + Perplexity -->
+            <div class="hero__cluster hero__cluster--right">
+              <div class="glass-tile glass-tile--gemini">
+                <div class="glass-tile__icon">
+                  <img src="assets/logos/gemini.svg" alt="" width="46" height="46" />
+                </div>
+                <span class="glass-tile__label">Gemini</span>
+              </div>
+
+              <div class="glass-tile glass-tile--claude">
+                <div class="glass-tile__icon">
+                  <img src="assets/logos/claude.svg" alt="" width="46" height="46" />
+                </div>
+                <span class="glass-tile__label">Claude</span>
+              </div>
+
+              <div class="glass-tile glass-tile--perplexity">
+                <div class="glass-tile__icon">
+                  <img src="assets/logos/perplexity.svg" alt="" width="46" height="46" />
+                </div>
+                <span class="glass-tile__label">Perplexity</span>
+              </div>
+            </div>
+          </div>
+
           <div class="hero__copy">
             <h1 class="hero__title">
-              Websites Built for<br />
+              Websites Built to<br />
               <span class="typewriter-container">
-                <span class="typewriter-text">Qualified Leads.</span><span class="typewriter-cursor" aria-hidden="true">|</span>
+                <span class="typewriter-text">Show Up on ChatGPT.</span><span class="typewriter-cursor" aria-hidden="true">|</span>
               </span>
             </h1>
 
             <p class="hero__subtitle">
-              Replace slow templates and dead contact forms with a custom site
-              that turns visitors into qualified leads.
+              We rebuild slow, invisible websites into sub-second platforms
+              engineered for AEO &amp; GEO, so ChatGPT, Gemini, Claude, and Google
+              can read, trust, and recommend your business.
             </p>
 
             <div class="hero__actions">
               <a href="book.html" class="btn btn--primary">
-                <span>Book a Call</span>
+                <span>Book a Discovery Call</span>
                 <span class="btn__arrow" aria-hidden="true">&rarr;</span>
               </a>
               <a href="#work" class="btn btn--secondary">
-                <span>Client Work</span>
+                <span>See Live Work</span>
                 <span class="btn__arrow" aria-hidden="true">&darr;</span>
               </a>
             </div>
-
-            <p class="hero__remark">
-              Free custom preview &mdash;
-              <span class="hero__remark-accent">before you pay a dollar.</span>
-            </p>
           </div>
         </div>
 
         <!-- Bottom 3 Center-Aligned Points (Vertical lines ONLY, no boxes, no horizontal lines) -->
         <div class="stats-bar" aria-label="Key Guarantees">
           <div class="stat">
-            <div class="stat__value">&lt; 1 sec</div>
-            <div class="stat__label">PAGE LOAD TIME</div>
+            <div class="stat__value">
+              <svg class="stat__icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M13 2L4.5 13.5H11.5L10.5 22L19.5 10.5H12.5L13 2Z" />
+              </svg>
+              <span>&lt; 1 sec</span>
+            </div>
+            <div class="stat__label">MOBILE LOAD SPEED</div>
           </div>
           <div class="stat">
-            <div class="stat__value">$0/mo</div>
-            <div class="stat__label">LIFETIME CLOUDFLARE HOSTING</div>
+            <div class="stat__value">
+              <svg class="stat__icon stat__icon--stroke" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="6" y="6" width="12" height="12" rx="2" />
+                <path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4" />
+                <text x="12" y="14.5" text-anchor="middle" fill="currentColor" stroke="none" font-size="6.5" font-weight="700" font-family="Plus Jakarta Sans, sans-serif">AI</text>
+              </svg>
+              <span>AEO + GEO</span>
+            </div>
+            <div class="stat__label">AI-READABLE STRUCTURE</div>
           </div>
           <div class="stat">
-            <div class="stat__value">5&ndash;7 Days</div>
-            <div class="stat__label">READY TO GO LIVE</div>
+            <div class="stat__value">
+              <svg class="stat__icon stat__icon--stroke" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="4.5" width="18" height="16.5" rx="2.5" />
+                <path d="M16 2.5v4M8 2.5v4M3 9.5h18" />
+                <circle cx="8" cy="13.5" r="0.9" fill="currentColor" stroke="none" />
+                <circle cx="12" cy="13.5" r="0.9" fill="currentColor" stroke="none" />
+                <circle cx="16" cy="13.5" r="0.9" fill="currentColor" stroke="none" />
+                <circle cx="8" cy="17" r="0.9" fill="currentColor" stroke="none" />
+                <circle cx="12" cy="17" r="0.9" fill="currentColor" stroke="none" />
+              </svg>
+              <span>5&ndash;7 Days</span>
+            </div>
+            <div class="stat__label">LAUNCH TIMELINE</div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- SECTION 2: WHAT YOU GET — 4-CARD CALENDLY SPOTLIGHT DECK -->
-    <section class="benefits" id="what-you-get" aria-labelledby="benefits-heading">
+    <!-- SECTION 2: THE REAL PROBLEM (WHITE BG + CHATGPT LIVE DEMO) -->
+    <section class="ai-gap" id="can-ai-read" aria-labelledby="ai-gap-heading">
       <div class="container container--wide">
-        <header class="benefits__header">
-          <h2 class="section-title" id="benefits-heading">
-            One Custom Build.
-            <span class="section-title__highlight">$0/mo Forever.</span>
+        <header class="ai-gap__top">
+          <h2 class="section-title ai-gap__top-title" id="ai-gap-heading">
+            The <span class="section-title__highlight">Real Problem</span>
           </h2>
-          <p class="section-subtitle">
-            Every system built in from day one &mdash; lifetime Cloudflare hosting, online booking, live Google Sheets sync, and sub-second mobile speed.
-          </p>
         </header>
 
-        <div class="timeline-deck" data-spotlight-deck aria-label="Core Website Features">
-          <!-- Card 1: Fast Forms -> Google Sheets -->
-          <article class="timeline-card timeline-card--2 is-active" tabindex="0" aria-expanded="true" data-spotlight-card>
-            <div class="timeline-card__top">
-              <h3 class="timeline-card__title">
-                <span class="timeline-card__num">Fast Forms</span> &rarr; Google Sheets
+        <div class="ai-gap__part">
+          <div class="ai-gap__grid">
+            <!-- Left Column: Header, Subheader, & 2 Red Illustration Points -->
+            <div class="ai-gap__copy">
+              <h3 class="ai-gap__title">
+                Can AI actually read your website?
               </h3>
-              <p class="timeline-card__summary">
-                Every quote inquiry organized automatically in real time.
+              <p class="ai-gap__subtitle">
+                Buyers now ask <span class="ai-gap__sub-highlight">ChatGPT and Gemini who to hire</span> before scrolling Google.
               </p>
 
-              <ul class="timeline-steps">
-                <li class="timeline-step">
-                  <span class="timeline-step__icon timeline-step__icon--lime" aria-hidden="true">
-                    <svg viewBox="0 0 16 16" fill="none"><rect x="3" y="2.5" width="10" height="11" rx="1.5" stroke="currentColor" stroke-width="1.35"/><path d="M3 6.5h10M7.5 6.5v7" stroke="currentColor" stroke-width="1.35"/></svg>
+              <ul class="ai-gap__list">
+                <li>
+                  <span class="ai-gap__icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M9.88 9.88a3 3 0 1 0 4.24 4.24" />
+                      <path d="M10.73 5.08A10.43 10.43 0 0 1 12 5c7 0 10 7 10 7a13.16 13.16 0 0 1-1.67 2.68" />
+                      <path d="M6.61 6.61A13.526 13.526 0 0 0 2 12s3 7 10 7a9.74 9.74 0 0 0 5.39-1.61" />
+                      <line x1="2" y1="2" x2="22" y2="22" />
+                    </svg>
                   </span>
-                  <span>Every inquiry logs live to Google Sheets</span>
+                  <span><strong>AI tools can&rsquo;t read</strong> your services or contact details on <strong>older websites</strong>.</span>
                 </li>
-                <li class="timeline-step">
-                  <span class="timeline-step__icon timeline-step__icon--sky" aria-hidden="true">
-                    <svg viewBox="0 0 16 16" fill="none"><path d="M2.5 4.2h11v7.6h-11z" stroke="currentColor" stroke-width="1.35" stroke-linejoin="round"/><path d="M2.8 4.6L8 8.6l5.2-4" stroke="currentColor" stroke-width="1.35" stroke-linecap="round"/></svg>
+                <li>
+                  <span class="ai-gap__icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                      <polyline points="16 2 22 2 22 8" />
+                      <line x1="15" y1="9" x2="22" y2="2" />
+                    </svg>
                   </span>
-                  <span>Instant confirmation reply sent to buyer</span>
+                  <span><strong>Customers end up calling your competitor</strong> without ever seeing your site.</span>
                 </li>
               </ul>
             </div>
 
-            <div class="timeline-visual" aria-hidden="true">
-              <svg class="timeline-visual__ribbon" viewBox="0 0 248 240" fill="none" preserveAspectRatio="none">
-                <path d="M-20 120C28 120 34 210 88 210C142 210 144 96 196 96C240 96 248 164 276 164V256H-20V120Z" fill="url(#ribbonGrad2)"/>
-                <defs>
-                  <linearGradient id="ribbonGrad2" x1="0" y1="90" x2="248" y2="230" gradientUnits="userSpaceOnUse">
-                    <stop offset="0%" stop-color="#FFEDD5" stop-opacity="0.9"/>
-                    <stop offset="55%" stop-color="#FEF3C7" stop-opacity="0.8"/>
-                    <stop offset="100%" stop-color="#ECFCCB" stop-opacity="0.85"/>
-                  </linearGradient>
-                </defs>
-              </svg>
+            <!-- Right Column: Dark ChatGPT UI Simulation + 4 Touching AI Logos -->
+            <div class="ai-gap__visual" aria-hidden="true">
+              <div class="ai-gap__stage">
+                <!-- 4 Surrounding AI Model Logos (Slightly Touching the Black Card, clear of composer controls) -->
+                <div class="ai-orbit-badge ai-orbit-badge--chatgpt">
+                  <svg viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M22.28 9.82a5.98 5.98 0 0 0-.52-4.91 6.05 6.05 0 0 0-6.51-2.9A6.07 6.07 0 0 0 4.98 4.18a5.98 5.98 0 0 0-4 2.9 6.05 6.05 0 0 0 .74 7.1 5.98 5.98 0 0 0 .51 4.91 6.05 6.05 0 0 0 6.51 2.9A5.98 5.98 0 0 0 13.26 24a6.06 6.06 0 0 0 5.77-4.21 5.99 5.99 0 0 0 4-2.9 6.06 6.06 0 0 0-.75-7.07zM13.26 22.43a4.48 4.48 0 0 1-2.88-1.04l.14-.08 4.78-2.76a.8.8 0 0 0 .39-.68v-6.74l2.02 1.17a.07.07 0 0 1 .04.05v5.58a4.5 4.5 0 0 1-4.49 4.5zm-9.66-4.13a4.47 4.47 0 0 1-.54-3.01l.14.08 4.78 2.76a.77.77 0 0 0 .78 0l5.84-3.37v2.33a.08.08 0 0 1-.03.06l-4.84 2.79a4.5 4.5 0 0 1-6.13-1.64zM2.34 7.9a4.49 4.49 0 0 1 2.37-1.97V11.6a.77.77 0 0 0 .39.68l5.81 3.35-2.02 1.17a.08.08 0 0 1-.07 0L4 14.01A4.5 4.5 0 0 1 2.34 7.9zm16.6 3.86L13.1 8.36l2.02-1.16a.08.08 0 0 1 .07 0l4.84 2.79a4.49 4.49 0 0 1-.68 8.1v-5.67a.79.79 0 0 0-.41-.66zm2.01-3.02l-.14-.09-4.77-2.78a.78.78 0 0 0-.79 0L9.41 9.23V6.9a.07.07 0 0 1 .03-.06l4.83-2.79a4.5 4.5 0 0 1 6.68 4.66zM8.31 12.86l-2.02-1.16a.08.08 0 0 1-.04-.06V6.07a4.5 4.5 0 0 1 7.38-3.45l-.14.08-4.78 2.76a.8.8 0 0 0-.39.68v6.72zm1.1-2.37l2.6-1.5 2.6 1.5v3l-2.6 1.5-2.6-1.5v-3z"/>
+                  </svg>
+                </div>
+                <div class="ai-orbit-badge ai-orbit-badge--gemini">
+                  <img src="assets/logos/gemini.svg" alt="" width="36" height="36" />
+                </div>
+                <div class="ai-orbit-badge ai-orbit-badge--claude">
+                  <img src="assets/logos/claude.svg" alt="" width="36" height="36" />
+                </div>
+                <div class="ai-orbit-badge ai-orbit-badge--perplexity">
+                  <img src="assets/logos/perplexity.svg" alt="" width="36" height="36" />
+                </div>
 
-              <div class="timeline-visual__glow timeline-visual__glow--2"></div>
-              <div class="timeline-visual__stage">
-                <div class="cal-bezel">
-                  <div class="cal-float-tiles" aria-hidden="true">
-                    <span class="cal-float-tile cal-float-tile--a">
-                      <svg viewBox="0 0 24 24" fill="none">
-                        <path d="M6 2.5h8.5L19 7v14.5a1.5 1.5 0 01-1.5 1.5H6a1.5 1.5 0 01-1.5-1.5v-17A1.5 1.5 0 016 2.5z" fill="#0F9D58"/>
-                        <path d="M14.5 2.5V7H19l-4.5-4.5z" fill="#0B8043"/>
-                        <rect x="7.5" y="10.5" width="9" height="7" rx="0.6" stroke="#FFFFFF" stroke-width="1.3"/>
-                        <path d="M7.5 14h9M12 10.5v7" stroke="#FFFFFF" stroke-width="1.3"/>
-                      </svg>
-                    </span>
-                    <span class="cal-float-tile cal-float-tile--b">
-                      <svg viewBox="0 0 24 24" fill="none">
-                        <path d="M2 7.2V18a2 2 0 002 2h3v-8.8L2 7.2z" fill="#4285F4"/>
-                        <path d="M22 7.2V18a2 2 0 01-2 2h-3v-8.8l5-4z" fill="#34A853"/>
-                        <path d="M17 11.2V5l5 2.2-5 4z" fill="#FBBC04"/>
-                        <path d="M7 11.2V5L2 7.2l5 4z" fill="#C5221F"/>
-                        <path d="M7 5v6.2l5 3.8 5-3.8V5l-5 3.8L7 5z" fill="#EA4335"/>
-                      </svg>
-                    </span>
+                <!-- Dark ChatGPT Interface Card -->
+                <div class="chatgpt-sim" data-chatgpt-sim>
+                  <div class="chatgpt-sim__topbar">
+                    <span class="chatgpt-sim__model">ChatGPT</span>
+                  </div>
+                  <div class="chatgpt-sim__body">
+                  <!-- State 1: Idle "What's on your mind today?" -->
+                  <div class="chatgpt-sim__idle" data-sim-idle>
+                    <div class="chatgpt-sim__greeting">What&rsquo;s on your mind today?</div>
+                    <ul class="chatgpt-sim__suggestions">
+                      <li>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                          <rect x="3" y="3" width="18" height="18" rx="3" />
+                          <circle cx="8.5" cy="8.5" r="1.5" />
+                          <path d="M21 15l-5-5L5 21" />
+                        </svg>
+                        <span>Create an image</span>
+                      </li>
+                      <li>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                          <path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z" />
+                        </svg>
+                        <span>Write or edit</span>
+                      </li>
+                      <li>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                          <circle cx="12" cy="12" r="9" />
+                          <path d="M3.6 9h16.8M3.6 15h16.8M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18" />
+                        </svg>
+                        <span>Search the web</span>
+                      </li>
+                    </ul>
                   </div>
 
-                  <div class="timeline-visual__card">
-                    <div class="wform-title">Get a Free Quote</div>
+                  <!-- State 2: Active Query + Error Response -->
+                  <div class="chatgpt-sim__thread" data-sim-thread>
+                    <div class="chatgpt-sim__user-bubble" data-sim-sent>
+                      Tell me about apexdentalcare.com. Can I contact them?
+                    </div>
 
-                    <div class="wform-fields">
-                      <div class="wform-input">
-                        <span class="wform-lbl">Name</span>
-                        <span class="wform-val">Sarah Miller</span>
+                    <div class="chatgpt-sim__thinking" data-sim-thinking>
+                      <span></span><span></span><span></span>
+                    </div>
+
+                    <div class="chatgpt-sim__reply" data-sim-error>
+                      <div class="chatgpt-sim__cant-read">
+                        <span class="chatgpt-sim__cant-read-icon" aria-hidden="true">
+                          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round">
+                            <path d="M18 6L6 18M6 6l12 12" />
+                          </svg>
+                        </span>
+                        <span class="chatgpt-sim__cant-read-text">I can&rsquo;t read this website.</span>
                       </div>
-                      <div class="wform-input">
-                        <span class="wform-lbl">Work Email</span>
-                        <span class="wform-val">sarah@company.com</span>
-                      </div>
-                      <div class="wform-submit">Send Request &rarr;</div>
+                      <p class="chatgpt-sim__reply-text">
+                        <span data-sim-reply></span><span class="chatgpt-sim__reply-emoji" data-sim-emoji>&#128542;</span>
+                      </p>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Bottom ChatGPT Input Composer -->
+                <div class="chatgpt-sim__composer">
+                  <div class="chatgpt-sim__input">
+                    <span data-sim-input class="chatgpt-sim__placeholder">Ask ChatGPT</span>
+                    <span class="chatgpt-sim__cursor" data-sim-cursor></span>
+                  </div>
+                  <div class="chatgpt-sim__controls">
+                    <span class="chatgpt-sim__plus">+</span>
+                    <div class="chatgpt-sim__right-controls">
+                      <svg class="chatgpt-sim__mic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                        <rect x="9" y="3" width="6" height="11" rx="3" />
+                        <path d="M5 10v1a7 7 0 0 0 14 0v-1M12 18v3" />
+                      </svg>
+                      <span class="chatgpt-sim__send" data-sim-send>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+                          <path d="M12 5v14M7 9v6M17 9v6M3 11v2M21 11v2" />
+                        </svg>
+                      </span>
                     </div>
                   </div>
                 </div>
               </div>
             </div>
-          </article>
+          </div>
+        </div>
+        </div>
 
-          <div class="deck-connector" aria-hidden="true">
-            <svg viewBox="0 0 34 64" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <path d="M0 0C0 0 2 23 17 23C32 23 34 0 34 0V64C34 64 32 41 17 41C2 41 0 64 0 64V0Z" fill="#FFFFFF"/>
-            </svg>
+        <!-- PART 2: SLOW SPEED (GOOGLE SEARCH -> 5s BUFFERING DEMO) -->
+        <div class="ai-gap__part ai-gap__part--spaced">
+          <div class="ai-gap__grid ai-gap__grid--reverse">
+            <!-- Left Column on Desktop: Google Search -> 5s Buffering Loop -->
+            <div class="ai-gap__visual" aria-hidden="true">
+              <div class="ai-gap__stage ai-gap__stage--grid">
+                <div class="google-sim" data-google-sim>
+                  <!-- Phase 1: Google Search UI -->
+                  <div class="google-sim__search" data-gsim-search>
+                    <div class="google-sim__wordmark" aria-hidden="true">
+                      <span class="g-b">G</span><span class="g-r">o</span><span class="g-y">o</span><span class="g-b">g</span><span class="g-g">l</span><span class="g-r">e</span>
+                    </div>
+                    <div class="google-sim__bar">
+                      <span class="google-sim__plus">+</span>
+                      <span class="google-sim__query">
+                        <span data-gsim-input class="google-sim__placeholder">Ask Google</span>
+                        <span class="google-sim__cursor"></span>
+                      </span>
+                      <span class="google-sim__aimode">AI Mode</span>
+                    </div>
+                    <ul class="google-sim__suggestions">
+                      <li class="is-active">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                          <circle cx="11" cy="11" r="7" />
+                          <path d="M21 21l-4.35-4.35" />
+                        </svg>
+                        <span>apexdentalcare.com</span>
+                      </li>
+                      <li>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                          <circle cx="12" cy="12" r="9" />
+                          <path d="M12 7v5l3 2" />
+                        </svg>
+                        <span>apexdentalcare.com services</span>
+                      </li>
+                      <li>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                          <circle cx="12" cy="12" r="9" />
+                          <path d="M12 7v5l3 2" />
+                        </svg>
+                        <span>apexdentalcare.com contact</span>
+                      </li>
+                    </ul>
+                  </div>
+
+                  <!-- Phase 2: 5s Buffering / Loading Screen (Minimal) -->
+                  <div class="google-sim__loading" data-gsim-loading>
+                    <div class="google-sim__browser-bar">
+                      <span class="google-sim__tab-dot"></span>
+                      <span class="google-sim__url">apexdentalcare.com</span>
+                    </div>
+                    <div class="google-sim__progress-track">
+                      <div class="google-sim__progress-fill"></div>
+                    </div>
+                    <div class="google-sim__spinner-wrap">
+                      <div class="google-sim__spinner"></div>
+                      <div class="google-sim__timer" data-gsim-timer>0.0s</div>
+                    </div>
+                    <div class="google-sim__skeletons">
+                      <span class="sk-line sk-line--lg"></span>
+                      <span class="sk-line sk-line--md"></span>
+                      <span class="sk-box"></span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right Column on Desktop: Slow Speed Copy -->
+            <div class="ai-gap__copy">
+              <h3 class="ai-gap__title">
+                Is your website too slow?
+              </h3>
+              <p class="ai-gap__subtitle">
+                Most websites take <span class="ai-gap__sub-highlight">5 to 10 seconds to open</span> on mobile, and nobody waits.
+              </p>
+
+              <ul class="ai-gap__list">
+                <li>
+                  <span class="ai-gap__icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                      <polyline points="9 14 4 9 9 4" />
+                      <path d="M20 20v-7a4 4 0 0 0-4-4H4" />
+                    </svg>
+                  </span>
+                  <span><strong>Visitors hit the back button</strong> before your page loads.</span>
+                </li>
+                <li>
+                  <span class="ai-gap__icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                      <polyline points="22 17 13.5 8.5 8.5 13.5 2 7" />
+                      <polyline points="16 17 22 17 22 11" />
+                    </svg>
+                  </span>
+                  <span><strong>Slow, bloated templates</strong> push your site down in Google results.</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- PART 3: DEAD FORMS + NO BOOKING CALLS -->
+        <div class="ai-gap__part ai-gap__part--spaced">
+          <div class="ai-gap__grid">
+            <!-- Left Column: Dead Forms Copy -->
+            <div class="ai-gap__copy">
+              <h3 class="ai-gap__title">
+                Are visitors leaving without booking?
+              </h3>
+              <p class="ai-gap__subtitle">
+                Ready buyers <span class="ai-gap__sub-highlight">want to talk now</span>, not wait days for an email reply.
+              </p>
+
+              <ul class="ai-gap__list">
+                <li>
+                  <span class="ai-gap__icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M22 13V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v12c0 1.1.9 2 2 2h8" />
+                      <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                      <path d="m17 17 4 4" />
+                      <path d="m21 17-4 4" />
+                    </svg>
+                  </span>
+                  <span><strong>Static contact forms</strong> go unanswered or get buried in spam.</span>
+                </li>
+                <li>
+                  <span class="ai-gap__icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                      <rect x="3" y="4" width="18" height="18" rx="2" />
+                      <path d="M16 2v4M8 2v4M3 10h18" />
+                      <path d="m10 14 4 4M14 14l-4 4" />
+                    </svg>
+                  </span>
+                  <span><strong>Without instant booking</strong>, visitors call someone who responds faster.</span>
+                </li>
+              </ul>
+            </div>
+
+            <!-- Right Column: White SaaS Contact Us Card + Animated Mouse Cursor -->
+            <div class="ai-gap__visual" aria-hidden="true">
+              <div class="ai-gap__stage ai-gap__stage--grid">
+                <div class="form-sim" data-form-sim>
+                  <!-- Animated Mouse Pointer Cursor -->
+                  <div class="form-sim__pointer" data-fsim-pointer>
+                    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                      <path d="M5.5 3.21V20.8c0 .45.54.67.85.35l4.86-4.86a.5.5 0 0 1 .35-.15h6.87a.5.5 0 0 0 .35-.85L6.35 2.86a.5.5 0 0 0-.85.35Z" />
+                    </svg>
+                    <span class="form-sim__click-ring"></span>
+                  </div>
+
+                  <div class="form-sim__header">
+                    <div class="form-sim__avatar" aria-hidden="true">
+                      <img src="assets/avatar-contact.jpg?v=2" alt="" width="40" height="40" />
+                    </div>
+                    <span class="form-sim__title">Contact Us</span>
+                  </div>
+
+                  <!-- State 1: Multi-Field White Contact Form -->
+                  <div class="form-sim__view">
+                    <div class="form-sim__field">
+                      <label class="form-sim__label">Name</label>
+                      <div class="form-sim__input" data-fsim-box="name">
+                        <span data-fsim-name class="form-sim__placeholder">Your name</span>
+                        <span class="form-sim__cursor" data-fsim-cursor="name"></span>
+                      </div>
+                    </div>
+
+                    <div class="form-sim__row">
+                      <div class="form-sim__field">
+                        <label class="form-sim__label">Email</label>
+                        <div class="form-sim__input" data-fsim-box="email">
+                          <span data-fsim-email class="form-sim__placeholder">you@company.com</span>
+                          <span class="form-sim__cursor" data-fsim-cursor="email"></span>
+                        </div>
+                      </div>
+                      <div class="form-sim__field">
+                        <label class="form-sim__label">Phone</label>
+                        <div class="form-sim__input" data-fsim-box="phone">
+                          <span data-fsim-phone class="form-sim__placeholder">+91 98204 00000</span>
+                          <span class="form-sim__cursor" data-fsim-cursor="phone"></span>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="form-sim__field">
+                      <label class="form-sim__label">Note</label>
+                      <div class="form-sim__input form-sim__input--note" data-fsim-box="note">
+                        <span data-fsim-note class="form-sim__placeholder">Write a short note&hellip;</span>
+                        <span class="form-sim__cursor" data-fsim-cursor="note"></span>
+                      </div>
+                    </div>
+
+                    <button type="button" class="form-sim__btn" data-fsim-btn tabindex="-1">
+                      <span class="form-sim__btn-text" data-fsim-btn-text>Submit</span>
+                    </button>
+                  </div>
+
+                  <!-- State 2: Big Red Error Screen -->
+                  <div class="form-sim__error-screen" data-fsim-error>
+                    <div class="form-sim__error-badge" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round">
+                        <path d="M18 6L6 18M6 6l12 12" />
+                      </svg>
+                    </div>
+                    <div class="form-sim__error-title">Error</div>
+                    <p class="form-sim__error-sub">Form failed to submit. Please try again.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: HOW WE FIX IT — LEFT COPY + RIGHT WHITE HALF-MOBILE CHATGPT DEMO -->
+    <section class="ai-demo" id="ai-demo" aria-labelledby="ai-demo-heading">
+      <div class="container container--wide">
+        <header class="ai-demo__top">
+          <h2 class="section-title ai-demo__top-title" id="ai-demo-heading">
+            How <span class="ai-demo__yellow">We Fix It</span>
+          </h2>
+        </header>
+
+        <div class="ai-demo__grid">
+          <!-- Left Column: Title, AI Logos, & Subtitle -->
+          <div class="ai-demo__copy">
+            <h3 class="ai-demo__title">
+              Get Recommended Across Every AI Search Tool
+            </h3>
+            <div class="ai-demo__logos" aria-label="ChatGPT, Gemini, Claude, Perplexity">
+              <span class="ai-demo__logo-item" title="ChatGPT">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M22.28 9.82a5.98 5.98 0 0 0-.52-4.91 6.05 6.05 0 0 0-6.51-2.9A6.07 6.07 0 0 0 4.98 4.18a5.98 5.98 0 0 0-4 2.9 6.05 6.05 0 0 0 .74 7.1 5.98 5.98 0 0 0 .51 4.91 6.05 6.05 0 0 0 6.51 2.9A5.98 5.98 0 0 0 13.26 24a6.06 6.06 0 0 0 5.77-4.21 5.99 5.99 0 0 0 4-2.9 6.06 6.06 0 0 0-.75-7.07zM13.26 22.43a4.48 4.48 0 0 1-2.88-1.04l.14-.08 4.78-2.76a.8.8 0 0 0 .39-.68v-6.74l2.02 1.17a.07.07 0 0 1 .04.05v5.58a4.5 4.5 0 0 1-4.49 4.5zm-9.66-4.13a4.47 4.47 0 0 1-.54-3.01l.14.08 4.78 2.76a.77.77 0 0 0 .78 0l5.84-3.37v2.33a.08.08 0 0 1-.03.06l-4.84 2.79a4.5 4.5 0 0 1-6.13-1.64zM2.34 7.9a4.49 4.49 0 0 1 2.37-1.97V11.6a.77.77 0 0 0 .39.68l5.81 3.35-2.02 1.17a.08.08 0 0 1-.07 0L4 14.01A4.5 4.5 0 0 1 2.34 7.9zm16.6 3.86L13.1 8.36l2.02-1.16a.08.08 0 0 1 .07 0l4.84 2.79a4.49 4.49 0 0 1-.68 8.1v-5.67a.79.79 0 0 0-.41-.66zm2.01-3.02l-.14-.09-4.77-2.78a.78.78 0 0 0-.79 0L9.41 9.23V6.9a.07.07 0 0 1 .03-.06l4.83-2.79a4.5 4.5 0 0 1 6.68 4.66zM8.31 12.86l-2.02-1.16a.08.08 0 0 1-.04-.06V6.07a4.5 4.5 0 0 1 7.38-3.45l-.14.08-4.78 2.76a.8.8 0 0 0-.39.68v6.72zm1.1-2.37l2.6-1.5 2.6 1.5v3l-2.6 1.5-2.6-1.5v-3z"/>
+                </svg>
+              </span>
+              <span class="ai-demo__logo-item" title="Gemini">
+                <img src="assets/logos/gemini.svg" alt="Gemini" width="38" height="38" />
+              </span>
+              <span class="ai-demo__logo-item" title="Claude">
+                <img src="assets/logos/claude.svg" alt="Claude" width="38" height="38" />
+              </span>
+              <span class="ai-demo__logo-item" title="Perplexity">
+                <img src="assets/logos/perplexity.svg" alt="Perplexity" width="38" height="38" />
+              </span>
+            </div>
+            <p class="ai-demo__subtitle">
+              When buyers ask ChatGPT, Gemini, Claude, or Perplexity who to hire, your business shows up with your services and link ready to click.
+            </p>
+            <div class="ai-demo__actions">
+              <a href="#work" class="ai-demo__link">Learn More</a>
+            </div>
           </div>
 
-          <!-- Card 2: 24/7 Automated Booking System -->
-          <article class="timeline-card timeline-card--1" tabindex="0" aria-expanded="false" data-spotlight-card>
-            <div class="timeline-card__top">
-              <h3 class="timeline-card__title">
-                <span class="timeline-card__num">24/7</span> Automated Booking System
-              </h3>
-              <p class="timeline-card__summary">
-                Turn curious visitors into booked calls while you sleep.
-              </p>
+          <!-- Right Column: 3D AI Bot + Grounded White Phone ChatGPT UI -->
+          <div class="ai-demo__visual">
+            <div class="ai-demo__stage">
+              <div class="ai-demo__bot-wrap" aria-hidden="true">
+                <div class="ai-demo__sparks ai-demo__sparks--left">
+                  <span></span>
+                  <span></span>
+                </div>
+                <img src="assets/ai-bot.webp" alt="" class="ai-demo__bot" width="312" height="320" loading="lazy" />
+              </div>
 
-              <ul class="timeline-steps">
-                <li class="timeline-step">
-                  <span class="timeline-step__icon timeline-step__icon--lime" aria-hidden="true">
-                    <svg viewBox="0 0 16 16" fill="none"><rect x="2.5" y="3.5" width="11" height="10" rx="1.8" stroke="currentColor" stroke-width="1.35"/><path d="M5.2 2.2v2.4M10.8 2.2v2.4M2.5 6.8h11" stroke="currentColor" stroke-width="1.35" stroke-linecap="round"/></svg>
-                  </span>
-                  <span>Live open slots (zero double-bookings)</span>
-                </li>
-                <li class="timeline-step">
-                  <span class="timeline-step__icon timeline-step__icon--teal" aria-hidden="true">
-                    <svg viewBox="0 0 16 16" fill="none"><path d="M2.8 5.2h7.4v5.6H2.8z" stroke="currentColor" stroke-width="1.35" stroke-linejoin="round"/><path d="M10.2 7.2l3-1.7v5l-3-1.7" stroke="currentColor" stroke-width="1.35" stroke-linejoin="round"/></svg>
-                  </span>
-                  <span>Auto emails with Meet link or Maps pin</span>
-                </li>
-              </ul>
-            </div>
+              <div class="phone-half-shell">
+                <div class="ai-demo__sparks ai-demo__sparks--right" aria-hidden="true">
+                  <span></span>
+                  <span></span>
+                </div>
+                <div class="phone-half-frame">
+                <div class="phone-half-notch" aria-hidden="true"></div>
 
-            <div class="timeline-visual" aria-hidden="true">
-              <svg class="timeline-visual__ribbon" viewBox="0 0 248 240" fill="none" preserveAspectRatio="none">
-                <path d="M-24 196C14 196 22 104 72 104C122 104 128 214 176 214C224 214 232 126 276 126V256H-24V196Z" fill="url(#ribbonGrad1)"/>
-                <defs>
-                  <linearGradient id="ribbonGrad1" x1="0" y1="90" x2="248" y2="230" gradientUnits="userSpaceOnUse">
-                    <stop offset="0%" stop-color="#E0F2FE" stop-opacity="0.85"/>
-                    <stop offset="55%" stop-color="#ECFCCB" stop-opacity="0.75"/>
-                    <stop offset="100%" stop-color="#DCFCE7" stop-opacity="0.9"/>
-                  </linearGradient>
-                </defs>
-              </svg>
-
-              <div class="timeline-visual__glow timeline-visual__glow--1"></div>
-              <div class="timeline-visual__stage">
-                <div class="cal-bezel">
-                  <div class="cal-float-tiles cal-float-tiles--3" aria-hidden="true">
-                    <span class="cal-float-tile cal-float-tile--1">
-                      <svg viewBox="0 0 24 24" fill="none">
-                        <path d="M15 8.5V6a1.5 1.5 0 00-1.5-1.5h-8A1.5 1.5 0 004 6v12a1.5 1.5 0 001.5 1.5h8A1.5 1.5 0 0015 18v-2.5l4.2 3.4a.5.5 0 00.8-.4V5.5a.5.5 0 00-.8-.4L15 8.5z" fill="#00AC47"/>
-                        <path d="M15 12v3.5l4.2 3.4a.5.5 0 00.8-.4V12h-5z" fill="#00832D"/>
-                        <path d="M4 18a1.5 1.5 0 001.5 1.5H10V15H4v3z" fill="#0066DA"/>
-                        <path d="M4 6v3h6V4.5H5.5A1.5 1.5 0 004 6z" fill="#EA4335"/>
-                        <path d="M4 9h6v6H4V9z" fill="#FFBA00"/>
-                      </svg>
-                    </span>
-                    <span class="cal-float-tile cal-float-tile--2">
-                      <svg viewBox="0 0 24 24" fill="none">
-                        <path d="M2 7.2V18a2 2 0 002 2h3v-8.8L2 7.2z" fill="#4285F4"/>
-                        <path d="M22 7.2V18a2 2 0 01-2 2h-3v-8.8l5-4z" fill="#34A853"/>
-                        <path d="M17 11.2V5l5 2.2-5 4z" fill="#FBBC04"/>
-                        <path d="M7 11.2V5L2 7.2l5 4z" fill="#C5221F"/>
-                        <path d="M7 5v6.2l5 3.8 5-3.8V5l-5 3.8L7 5z" fill="#EA4335"/>
-                      </svg>
-                    </span>
-                    <span class="cal-float-tile cal-float-tile--3">
-                      <svg viewBox="0 0 24 24" fill="none">
-                        <path d="M12 2.5a6.5 6.5 0 00-6.5 6.5c0 4.6 6.5 12.5 6.5 12.5S18.5 13.6 18.5 9A6.5 6.5 0 0012 2.5z" fill="#EA4335"/>
-                        <path d="M12 2.5a6.5 6.5 0 016.5 6.5c0 1.4-.6 3-1.4 4.5L12 9V2.5z" fill="#4285F4"/>
-                        <path d="M12 9l-5.1 4.5C7.9 15.6 12 21.5 12 21.5V9z" fill="#34A853"/>
-                        <path d="M12 9l5.1 4.5A16 16 0 0112 21.5V9z" fill="#FBBC04"/>
-                        <circle cx="12" cy="9" r="2.4" fill="#FFFFFF"/>
-                      </svg>
-                    </span>
+                <div class="macbook-chatgpt phone-half-screen" data-aidemo-sim>
+                  <!-- Animated Mouse Pointer -->
+                  <div class="macbook-chatgpt__pointer" data-aidemo-pointer>
+                    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                      <path d="M5.5 3.21V20.8c0 .45.54.67.85.35l4.86-4.86a.5.5 0 0 1 .35-.15h6.87a.5.5 0 0 0 .35-.85L6.35 2.86a.5.5 0 0 0-.85.35Z" />
+                    </svg>
+                    <span class="macbook-chatgpt__click-ring"></span>
                   </div>
 
-                  <div class="timeline-visual__card">
-                    <div class="calcom-head">
-                      <strong>30m Discovery Call</strong>
-                      <span>Dec 2026 &middot; Pick a slot</span>
+                  <div class="macbook-chatgpt__head">
+                    <span class="macbook-chatgpt__model">ChatGPT</span>
+                  </div>
+
+                  <div class="macbook-chatgpt__body">
+                    <!-- Centered Greeting (visible while search bar is in middle) -->
+                    <div class="macbook-chatgpt__greeting">What can I help with?</div>
+
+                    <!-- User Prompt Bubble -->
+                    <div class="macbook-chatgpt__prompt-row">
+                      <div class="macbook-chatgpt__user-bubble">
+                        Tell me about subhamdesign.online.
+                      </div>
                     </div>
 
-                    <div class="cal-card-divider"></div>
+                    <!-- Thinking Dots -->
+                    <div class="macbook-chatgpt__thinking" data-aidemo-thinking>
+                      <span></span><span></span><span></span>
+                    </div>
 
-                    <div class="calcom-grid">
-                      <div class="calcom-days">
-                        <span class="calcom-hd">M</span><span class="calcom-hd">T</span><span class="calcom-hd">W</span><span class="calcom-hd">T</span><span class="calcom-hd">F</span>
-                        <span class="calcom-day calcom-day--active">7</span>
-                        <span class="calcom-day calcom-day--ring">8</span>
-                        <span class="calcom-day">9</span>
-                        <span class="calcom-day">10</span>
-                        <span class="calcom-day">11</span>
-                      </div>
+                    <!-- ChatGPT Response (Typed Sequentially) -->
+                    <div class="macbook-chatgpt__reply" data-aidemo-reply>
+                      <p class="macbook-chatgpt__intro" data-aidemo-intro></p>
 
-                      <div class="calcom-slots">
-                        <span class="calcom-slot"><i class="cal-dot"></i>9:00am</span>
-                        <span class="calcom-slot calcom-slot--active"><i class="cal-dot"></i>10:30am</span>
-                        <span class="calcom-slot"><i class="cal-dot"></i>1:00pm</span>
+                      <ul class="macbook-chatgpt__bullets">
+                        <li data-aidemo-li2>
+                          <span class="macbook-chatgpt__bullet-dot" aria-hidden="true"></span>
+                          <span>
+                            <span data-aidemo-b2></span>
+                            <span class="macbook-chatgpt__inline-contact" data-aidemo-contact>
+                              <a href="tel:+919508193533" class="macbook-chatgpt__inline-link">9508193533</a>
+                              <span>or email</span>
+                              <a href="mailto:hi@subhamdesign.online" class="macbook-chatgpt__email-link">
+                                <svg class="macbook-chatgpt__gmail" viewBox="0 0 24 24" aria-hidden="true">
+                                  <path fill="#EA4335" d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z"/>
+                                  <path fill="#4285F4" d="M0 5.457v13.909c0 .904.732 1.636 1.636 1.636h3.819V11.73L0 7.64z"/>
+                                  <path fill="#34A853" d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L24 7.64z"/>
+                                  <path fill="#FBBC05" d="M18.545 11.73V4.64L20.073 3.493C21.69 2.28 24 3.434 24 5.457v2.182L18.545 11.73z"/>
+                                  <path fill="#C5221F" d="M5.455 11.73V4.64L3.927 3.493C2.309 2.28 0 3.434 0 5.457v2.182L5.455 11.73z"/>
+                                </svg>
+                                <span>hi@subhamdesign.online</span>
+                              </a>
+                              <span>&#128516;</span>
+                            </span>
+                          </span>
+                        </li>
+                      </ul>
+
+                      <div class="macbook-chatgpt__socials" data-aidemo-socials>
+                        <a href="https://www.instagram.com/i._subham_/" target="_blank" rel="noopener noreferrer" class="macbook-chatgpt__social-icon" aria-label="Instagram" title="Instagram">
+                          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <rect x="2" y="2" width="20" height="20" rx="5" />
+                            <circle cx="12" cy="12" r="4" />
+                            <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+                          </svg>
+                        </a>
+                        <a href="https://www.linkedin.com/in/subhamkumar2004/" target="_blank" rel="noopener noreferrer" class="macbook-chatgpt__social-icon" aria-label="LinkedIn" title="LinkedIn">
+                          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                            <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+                          </svg>
+                        </a>
                       </div>
+                    </div>
+                  </div>
+
+                  <!-- ChatGPT Composer Bar -->
+                  <div class="macbook-chatgpt__composer" data-aidemo-composer aria-hidden="true">
+                    <span class="macbook-chatgpt__input">
+                      <span data-aidemo-input class="macbook-chatgpt__placeholder">Ask anything</span>
+                      <span class="macbook-chatgpt__cursor"></span>
+                    </span>
+                    <div class="macbook-chatgpt__composer-actions">
+                      <span class="macbook-chatgpt__plus">+</span>
+                      <span class="macbook-chatgpt__send" data-aidemo-send>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                          <path d="M12 19V5M5 12l7-7 7 7" />
+                        </svg>
+                      </span>
                     </div>
                   </div>
                 </div>
               </div>
             </div>
-          </article>
+            </div>
+          </div>
+        </div>
 
-          <div class="deck-connector" aria-hidden="true">
-            <svg viewBox="0 0 34 64" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <path d="M0 0C0 0 2 23 17 23C32 23 34 0 34 0V64C34 64 32 41 17 41C2 41 0 64 0 64V0Z" fill="#FFFFFF"/>
-            </svg>
+        <!-- 5-Step Solutions Timeline inside #ai-demo (Faded Center Line + Alternating Working UIs) -->
+        <div class="ai-demo__timeline">
+          <!-- 01: <1 sec Mobile-First Speed (UI Left, Text Right — Exact Section 2 Google Double-Box) -->
+          <div class="ai-demo__step ai-demo__step--ui-left">
+            <div class="ai-demo__step-visual">
+              <div class="ai-gap__stage ai-gap__stage--grid">
+                <div class="google-sim sol-speed-sim" data-sol-speed aria-label="Sub-second Google search and instant website load">
+                  <!-- Phase 1: Exact Google Search UI -->
+                  <div class="google-sim__search">
+                    <div class="google-sim__wordmark" aria-hidden="true">
+                      <span class="g-b">G</span><span class="g-r">o</span><span class="g-y">o</span><span class="g-b">g</span><span class="g-g">l</span><span class="g-r">e</span>
+                    </div>
+                    <div class="google-sim__bar">
+                      <span class="google-sim__plus">+</span>
+                      <span class="google-sim__query">
+                        <span data-sol-speed-input class="google-sim__placeholder">Ask Google</span>
+                        <span class="google-sim__cursor"></span>
+                      </span>
+                      <span class="google-sim__aimode">AI Mode</span>
+                    </div>
+                    <ul class="google-sim__suggestions">
+                      <li class="is-active">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                          <circle cx="11" cy="11" r="7" />
+                          <path d="M21 21l-4.35-4.35" />
+                        </svg>
+                        <span>aximdigitech.com</span>
+                      </li>
+                      <li>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                          <circle cx="12" cy="12" r="9" />
+                          <path d="M12 7v5l3 2" />
+                        </svg>
+                        <span>aximdigitech.com services</span>
+                      </li>
+                      <li>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                          <circle cx="12" cy="12" r="9" />
+                          <path d="M12 7v5l3 2" />
+                        </svg>
+                        <span>aximdigitech.com contact</span>
+                      </li>
+                    </ul>
+                  </div>
+
+                  <!-- Phase 2: Instant Loaded Website Screenshot (Compressed & Cropped) -->
+                  <div class="sol-speed-sim__site">
+                    <div class="google-sim__browser-bar">
+                      <span class="google-sim__tab-dot sol-speed-sim__dot"></span>
+                      <span class="google-sim__url">aximdigitech.com</span>
+                      <span class="sol-speed-sim__badge">&#9889; 0.6s</span>
+                    </div>
+                    <div class="sol-speed-sim__frame">
+                      <img
+                        src="assets/axim-speed.webp"
+                        alt="Axim Technologies website loaded in 0.6s"
+                        class="sol-speed-sim__img"
+                        width="343"
+                        height="540"
+                        loading="lazy"
+                      />
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="ai-demo__node" aria-hidden="true">01</div>
+
+            <div class="ai-demo__step-copy">
+              <h3 class="ai-demo__step-title">&lt; 1 sec Mobile-First Speed</h3>
+              <p class="ai-demo__step-sub">Built for phones first so impatient buyers never bounce.</p>
+              <ul class="ai-demo__step-list">
+                <li>
+                  <span class="ai-demo__bullet-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                      <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
+                    </svg>
+                  </span>
+                  <span>Custom code <strong>loads in under 1 second</strong> on any mobile connection.</span>
+                </li>
+                <li>
+                  <span class="ai-demo__bullet-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M12 2 2 7l10 5 10-5-10-5Z" />
+                      <path d="m2 17 10 5 10-5" />
+                      <path d="m2 12 10 5 10-5" />
+                    </svg>
+                  </span>
+                  <span>Zero slow themes or bloated plugins dragging your site down.</span>
+                </li>
+              </ul>
+              <div class="ai-demo__actions">
+                <a href="#work" class="ai-demo__link">Learn More</a>
+              </div>
+            </div>
           </div>
 
-          <!-- Card 3: $0/mo Lifetime Hosting -->
-          <article class="timeline-card timeline-card--3" tabindex="0" aria-expanded="false" data-spotlight-card>
-            <div class="timeline-card__top">
-              <h3 class="timeline-card__title">
-                <span class="timeline-card__num">$0/mo</span> Lifetime Hosting
-              </h3>
-              <p class="timeline-card__summary">
-                Keep your site live forever without monthly server bills.
-              </p>
-
-              <ul class="timeline-steps">
-                <li class="timeline-step">
-                  <span class="timeline-step__icon timeline-step__icon--lime" aria-hidden="true">
-                    <svg viewBox="0 0 16 16" fill="none"><path d="M8 2.5l4.5 1.8v3.6c0 2.9-1.9 4.9-4.5 5.6-2.6-.7-4.5-2.7-4.5-5.6V4.3L8 2.5z" stroke="currentColor" stroke-width="1.35" stroke-linejoin="round"/></svg>
+          <!-- 02: Fast Forms to Google Sheets (Text Left, UI Right — Exact Section 2 Form Double-Box) -->
+          <div class="ai-demo__step ai-demo__step--ui-right">
+            <div class="ai-demo__step-copy">
+              <h3 class="ai-demo__step-title">Fast Forms to Google Sheets</h3>
+              <p class="ai-demo__step-sub">Every quote inquiry organized automatically in real time.</p>
+              <ul class="ai-demo__step-list">
+                <li>
+                  <span class="ai-demo__bullet-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                      <rect x="3" y="3" width="18" height="18" rx="2" />
+                      <path d="M3 9h18M9 21V9" />
+                    </svg>
                   </span>
-                  <span>Global Cloudflare edge hosting &amp; free SSL</span>
+                  <span>No more broken forms, every lead <strong>logs straight to Google Sheets</strong> the second it is submitted.</span>
                 </li>
-                <li class="timeline-step">
-                  <span class="timeline-step__icon timeline-step__icon--sky" aria-hidden="true">
-                    <svg viewBox="0 0 16 16" fill="none"><rect x="2.5" y="4" width="11" height="8" rx="1.5" stroke="currentColor" stroke-width="1.35"/><path d="M2.5 7h11" stroke="currentColor" stroke-width="1.35"/></svg>
+                <li>
+                  <span class="ai-demo__bullet-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="m22 2-7 20-4-9-9-4Z" />
+                      <path d="M22 2 11 13" />
+                    </svg>
                   </span>
-                  <span>Zero monthly hosting bills or retainers</span>
+                  <span>Buyers get an <strong>instant confirmation reply</strong> so no inquiry goes cold.</span>
                 </li>
               </ul>
+              <div class="ai-demo__actions">
+                <a href="#work" class="ai-demo__link">Learn More</a>
+              </div>
             </div>
 
-            <div class="timeline-visual" aria-hidden="true">
-              <svg class="timeline-visual__ribbon" viewBox="0 0 248 240" fill="none" preserveAspectRatio="none">
-                <path d="M-16 184C36 184 44 102 96 102C148 102 156 196 208 196C244 196 254 134 276 134V256H-16V184Z" fill="url(#ribbonGrad3)"/>
-                <defs>
-                  <linearGradient id="ribbonGrad3" x1="0" y1="90" x2="248" y2="230" gradientUnits="userSpaceOnUse">
-                    <stop offset="0%" stop-color="#EDE9FE" stop-opacity="0.9"/>
-                    <stop offset="55%" stop-color="#E0F2FE" stop-opacity="0.8"/>
-                    <stop offset="100%" stop-color="#ECFCCB" stop-opacity="0.85"/>
-                  </linearGradient>
-                </defs>
-              </svg>
+            <div class="ai-demo__node" aria-hidden="true">02</div>
 
-              <div class="timeline-visual__glow timeline-visual__glow--3"></div>
-              <div class="timeline-visual__stage">
-                <div class="cal-bezel">
-                  <div class="cal-float-tiles" aria-hidden="true">
-                    <span class="cal-float-tile cal-float-tile--a cal-float-tile--cf">
-                      <svg viewBox="0 0 36 24" fill="none">
-                        <path d="M24.2 19.5H7.2a4.3 4.3 0 01-.4-8.6A6.8 6.8 0 0119.8 8.3a5.5 5.5 0 018 5.2c1.4.6 2.3 1.8 2.3 3.2 0 1.6-1.3 2.8-3 2.8h-2.9z" fill="#F38020"/>
-                        <path d="M27.3 19.5H15.2a3 3 0 01.3-6 4.5 4.5 0 018.4-1 3.5 3.5 0 015 3.3c.9.4 1.5 1.3 1.5 2.2 0 .9-.7 1.5-1.6 1.5h-1.5z" fill="#FAAE40"/>
-                      </svg>
-                    </span>
-                    <span class="cal-float-tile cal-float-tile--b">
-                      <svg viewBox="0 0 24 24" fill="none">
-                        <path d="M12 2.5l7 2.8v5.5c0 4.6-3 7.9-7 9.2-4-1.3-7-4.6-7-9.2V5.3L12 2.5z" fill="#10B981"/>
-                        <path d="M9.2 11.8l2 2 4-4" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                      </svg>
-                    </span>
+            <div class="ai-demo__step-visual">
+              <div class="ai-gap__stage ai-gap__stage--grid">
+                <div class="form-sim sol-sheets-sim" data-sol-sheets aria-label="Working contact form synced to Google Sheets">
+                  <div class="form-sim__pointer" data-sol-sheets-pointer>
+                    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                      <path d="M5.5 3.21V20.8c0 .45.54.67.85.35l4.86-4.86a.5.5 0 0 1 .35-.15h6.87a.5.5 0 0 0 .35-.85L6.35 2.86a.5.5 0 0 0-.85.35Z" />
+                    </svg>
+                    <span class="form-sim__click-ring"></span>
                   </div>
 
-                  <div class="timeline-visual__card">
-                    <div class="cf-hero-row">
-                      <svg class="cf-hero-logo" viewBox="0 0 48 32" fill="none" aria-hidden="true">
-                        <path d="M32.4 26H9.6a5.8 5.8 0 01-.5-11.5A9.1 9.1 0 0126.5 11a7.4 7.4 0 0110.7 7c1.9.8 3.1 2.4 3.1 4.3 0 2.1-1.7 3.7-4 3.7h-3.9z" fill="#F38020"/>
-                        <path d="M36.5 26H20.3a4 4 0 01.4-8 6 6 0 0111.2-1.4 4.7 4.7 0 016.7 4.4c1.2.6 2 1.7 2 3 0 1.2-1 2-2.1 2h-2z" fill="#FAAE40"/>
-                      </svg>
-                      <span class="cf-hero-name">Cloudflare Pages</span>
+                  <div class="form-sim__header">
+                    <div class="form-sim__avatar" aria-hidden="true">
+                      <img src="assets/avatar-contact.jpg?v=2" alt="" width="40" height="40" />
+                    </div>
+                    <span class="form-sim__title">Contact Us</span>
+                  </div>
+
+                  <div class="form-sim__view">
+                    <div class="form-sim__field">
+                      <label class="form-sim__label">Name</label>
+                      <div class="form-sim__input" data-sol-sheets-box="name">
+                        <span data-sol-sheets-name class="form-sim__placeholder">Your name</span>
+                        <span class="form-sim__cursor" data-sol-sheets-cursor="name"></span>
+                      </div>
                     </div>
 
-                    <div class="cal-card-divider"></div>
-
-                    <div class="cal-pill-row">
-                      <span class="cal-pill-lbl">Plan:</span>
-                      <span class="cal-pill-tag"><i class="cal-dot"></i>Free Hosting Forever</span>
+                    <div class="form-sim__row">
+                      <div class="form-sim__field">
+                        <label class="form-sim__label">Email</label>
+                        <div class="form-sim__input" data-sol-sheets-box="email">
+                          <span data-sol-sheets-email class="form-sim__placeholder">you@company.com</span>
+                          <span class="form-sim__cursor" data-sol-sheets-cursor="email"></span>
+                        </div>
+                      </div>
+                      <div class="form-sim__field">
+                        <label class="form-sim__label">Phone</label>
+                        <div class="form-sim__input" data-sol-sheets-box="phone">
+                          <span data-sol-sheets-phone class="form-sim__placeholder">+91 98204 00000</span>
+                          <span class="form-sim__cursor" data-sol-sheets-cursor="phone"></span>
+                        </div>
+                      </div>
                     </div>
-                    <div class="cal-pill-row">
-                      <span class="cal-pill-lbl">Live:</span>
-                      <span class="cal-pill-tag cal-pill-tag--green">99.99% Uptime &middot; SSL Free</span>
+
+                    <div class="form-sim__field">
+                      <label class="form-sim__label">Note</label>
+                      <div class="form-sim__input form-sim__input--note" data-sol-sheets-box="note">
+                        <span data-sol-sheets-note class="form-sim__placeholder">Write a short note&hellip;</span>
+                        <span class="form-sim__cursor" data-sol-sheets-cursor="note"></span>
+                      </div>
+                    </div>
+
+                    <button type="button" class="form-sim__btn" data-sol-sheets-btn tabindex="-1">
+                      <span class="form-sim__btn-text" data-sol-sheets-btn-text>Submit</span>
+                    </button>
+                  </div>
+
+                  <!-- Google Sheets Screen (Actual Spreadsheet Layout, New Row Appears From Top) -->
+                  <div class="sol-sheets-sim__drawer">
+                    <div class="sol-sheets-sim__head">
+                      <span class="sol-sheets-sim__icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="#0F9D58"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm2 16H8v-2h8v2zm0-4H8v-2h8v2zm-3-5V3.5L18.5 9H13z"/></svg>
+                      </span>
+                      <span>Leads &mdash; Google Sheets</span>
+                      <span class="sol-sheets-sim__live">Synced</span>
+                    </div>
+                    <div class="sol-gsheet">
+                      <div class="sol-gsheet__row sol-gsheet__row--cols">
+                        <span class="sol-gsheet__rnum"></span>
+                        <span>A</span><span>B</span><span>C</span><span>D</span>
+                      </div>
+                      <div class="sol-gsheet__row sol-gsheet__row--header">
+                        <span class="sol-gsheet__rnum">1</span>
+                        <span>Name</span><span>Email</span><span>Phone</span><span>Note</span>
+                      </div>
+                      <div class="sol-gsheet__row sol-gsheet__row--new">
+                        <span class="sol-gsheet__rnum">2</span>
+                        <span>Subham Kumar</span><span>hi@subhamdesign.online</span><span>+91 98204 61739</span><span>Need a fast website</span>
+                      </div>
+                      <div class="sol-gsheet__row">
+                        <span class="sol-gsheet__rnum">3</span>
+                        <span>Aarav Mehta</span><span>aarav@studio.in</span><span>+91 98112 45021</span><span>Redesign clinic site</span>
+                      </div>
+                      <div class="sol-gsheet__row">
+                        <span class="sol-gsheet__rnum">4</span>
+                        <span>Elena Rostova</span><span>elena@nordic.co</span><span>+44 7700 90012</span><span>AEO + speed fix</span>
+                      </div>
+                      <div class="sol-gsheet__row">
+                        <span class="sol-gsheet__rnum">5</span>
+                        <span>Rohan Verma</span><span>rohan@verma.co</span><span>+91 97650 31890</span><span>Custom landing page</span>
+                      </div>
                     </div>
                   </div>
                 </div>
               </div>
             </div>
-          </article>
-
-          <div class="deck-connector" aria-hidden="true">
-            <svg viewBox="0 0 34 64" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <path d="M0 0C0 0 2 23 17 23C32 23 34 0 34 0V64C34 64 32 41 17 41C2 41 0 64 0 64V0Z" fill="#FFFFFF"/>
-            </svg>
           </div>
 
-          <!-- Card 4: < 1 sec Mobile-First Speed -->
-          <article class="timeline-card timeline-card--4" tabindex="0" aria-expanded="false" data-spotlight-card>
-            <div class="timeline-card__top">
-              <h3 class="timeline-card__title">
-                <span class="timeline-card__num">&lt; 1 sec</span> Mobile-First Speed
-              </h3>
-              <p class="timeline-card__summary">
-                Built for phones first so impatient buyers never bounce.
-              </p>
-
-              <ul class="timeline-steps">
-                <li class="timeline-step">
-                  <span class="timeline-step__icon timeline-step__icon--lime" aria-hidden="true">
-                    <svg viewBox="0 0 16 16" fill="none"><path d="M9 2L4.2 9H8l-1 5 4.8-7H8l1-5z" stroke="currentColor" stroke-width="1.35" stroke-linejoin="round"/></svg>
-                  </span>
-                  <span>Custom code loads in under 1 second</span>
-                </li>
-                <li class="timeline-step">
-                  <span class="timeline-step__icon timeline-step__icon--teal" aria-hidden="true">
-                    <svg viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="5.5" stroke="currentColor" stroke-width="1.35"/><path d="M5 8.5l2 2 4-4" stroke="currentColor" stroke-width="1.35" stroke-linecap="round"/></svg>
-                  </span>
-                  <span>Zero slow themes or bloated plugins</span>
-                </li>
-              </ul>
-            </div>
-
-            <div class="timeline-visual" aria-hidden="true">
-              <svg class="timeline-visual__ribbon" viewBox="0 0 248 240" fill="none" preserveAspectRatio="none">
-                <path d="M-20 128C24 128 32 204 84 204C136 204 148 112 200 112C242 112 252 174 276 174V256H-20V128Z" fill="url(#ribbonGrad4)"/>
-                <defs>
-                  <linearGradient id="ribbonGrad4" x1="0" y1="90" x2="248" y2="230" gradientUnits="userSpaceOnUse">
-                    <stop offset="0%" stop-color="#DBEAFE" stop-opacity="0.9"/>
-                    <stop offset="55%" stop-color="#D1FAE5" stop-opacity="0.85"/>
-                    <stop offset="100%" stop-color="#FEF9C3" stop-opacity="0.8"/>
-                  </linearGradient>
-                </defs>
-              </svg>
-
-              <div class="timeline-visual__glow timeline-visual__glow--4"></div>
-              <div class="timeline-visual__stage">
-                <div class="cal-bezel">
-                  <div class="cal-float-tiles" aria-hidden="true">
-                    <span class="cal-float-tile cal-float-tile--a">
-                      <svg viewBox="0 0 24 24" fill="none">
-                        <path d="M21.8 12.2c0-.7-.1-1.4-.2-2H12v3.9h5.5a4.7 4.7 0 01-2 3.1v2.6h3.2c1.9-1.8 3.1-4.4 3.1-7.6z" fill="#4285F4"/>
-                        <path d="M12 22c2.7 0 5-.9 6.7-2.4l-3.2-2.6c-.9.6-2.1 1-3.5 1-2.7 0-5-1.8-5.8-4.3H2.9v2.7A10 10 0 0012 22z" fill="#34A853"/>
-                        <path d="M6.2 13.7a6 6 0 010-3.4V7.6H2.9a10 10 0 000 8.8l3.3-2.7z" fill="#FBBC05"/>
-                        <path d="M12 6c1.5 0 2.8.5 3.8 1.5l2.8-2.8C16.9 3 14.7 2 12 2A10 10 0 002.9 7.6l3.3 2.7C7 7.8 9.3 6 12 6z" fill="#EA4335"/>
-                      </svg>
-                    </span>
-                    <span class="cal-float-tile cal-float-tile--b">
-                      <svg viewBox="0 0 24 24" fill="none">
-                        <circle cx="12" cy="12" r="9.5" fill="#E6FAEE" stroke="#0CCE6B" stroke-width="2"/>
-                        <path d="M13 6.5L8.2 13h3.6l-.8 4.5 4.8-6.5h-3.6l.8-4.5z" fill="#058042"/>
-                      </svg>
-                    </span>
+          <!-- 03: 24/7 Automated Booking System (UI Left, Text Right — Same Phone Frame Design) -->
+          <div class="ai-demo__step ai-demo__step--ui-left">
+            <div class="ai-demo__step-visual">
+              <div class="phone-half-shell phone-half-shell--cal">
+                <div class="phone-half-frame phone-half-frame--cal">
+                  <div class="phone-half-notch" aria-hidden="true"></div>
+                  <div class="sol-cal phone-half-screen" data-sol-booking aria-label="24/7 Cal.com booking to iPhone notifications">
+                  <div class="form-sim__pointer" data-sol-book-pointer>
+                    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                      <path d="M5.5 3.21V20.8c0 .45.54.67.85.35l4.86-4.86a.5.5 0 0 1 .35-.15h6.87a.5.5 0 0 0 .35-.85L6.35 2.86a.5.5 0 0 0-.85.35Z" />
+                    </svg>
+                    <span class="form-sim__click-ring"></span>
                   </div>
 
-                  <div class="timeline-visual__card">
-                    <div class="cal-pill-row">
-                      <span class="cal-pill-lbl">Audit:</span>
-                      <span class="cal-pill-tag cal-pill-tag--green">0.6s Load (&lt; 1s)</span>
+                  <!-- Cal.com 3-Column Booking UI -->
+                  <div class="sol-cal__app">
+                    <div class="sol-cal__grid">
+                      <!-- Left Info Column -->
+                      <div class="sol-cal__info">
+                        <div class="sol-cal__avatar">sd.</div>
+                        <div class="sol-cal__host">Subham</div>
+                        <div class="sol-cal__title">15-Min Intro Call + Free Homepage Preview</div>
+                        <p class="sol-cal__desc">
+                          <strong>No hard pitch.</strong> If we&rsquo;re a fit, I&rsquo;ll design and send you a working preview.
+                        </p>
+                        <div class="sol-cal__meta-list">
+                          <span>&#128337; 15 min</span>
+                          <span>&#128249; Google Meet</span>
+                          <span>&#127760; Asia/Kolkata</span>
+                        </div>
+                      </div>
+
+                      <!-- Middle Calendar Column -->
+                      <div class="sol-cal__calendar">
+                        <div class="sol-cal__month">December <span>2026</span></div>
+                        <div class="sol-cal__weekdays">
+                          <span>SUN</span><span>MON</span><span>TUE</span><span>WED</span><span>THU</span><span>FRI</span><span>SAT</span>
+                        </div>
+                        <div class="sol-cal__days">
+                          <span></span><span></span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span>
+                          <span>6</span><span>7</span><span>8</span><span>9</span><span>10</span><span>11</span><span>12</span>
+                          <span>13</span><span>14</span><span class="is-avail" data-sol-book-day15>15</span><span class="is-avail" data-sol-book-date>16</span><span class="is-avail">17</span><span class="is-avail">18</span><span>19</span>
+                          <span>20</span><span class="is-avail">21</span><span class="is-avail">22</span><span class="is-avail">23</span><span class="is-avail">24</span><span class="is-avail">25</span><span>26</span>
+                        </div>
+                      </div>
+
+                      <!-- Right Slots + Submit Column -->
+                      <div class="sol-cal__slots-col">
+                        <div class="sol-cal__slots-head" data-sol-book-daylabel>Tue <span>15th</span></div>
+                        <div class="sol-cal__slots">
+                          <span class="sol-cal__slot"><i></i>2:00pm</span>
+                          <span class="sol-cal__slot"><i></i>2:15pm</span>
+                          <span class="sol-cal__slot" data-sol-book-time><i></i>2:30pm</span>
+                          <span class="sol-cal__slot"><i></i>2:45pm</span>
+                        </div>
+                        <button type="button" class="sol-cal__submit" data-sol-book-btn tabindex="-1">Submit</button>
+                      </div>
                     </div>
+                    <div class="sol-cal__brand">Cal.com</div>
+                  </div>
 
-                    <div class="cal-card-divider"></div>
+                  <!-- State 2: All disappears -> 2 iPhone Lockscreen Notifications -->
+                  <div class="sol-cal__iphone" aria-hidden="true">
+                    <div class="sol-cal__iphone-time">9:41</div>
+                    <div class="sol-cal__iphone-date">Tuesday, December 16</div>
+                    <div class="sol-cal__notifs">
+                      <div class="sol-ios-notif" data-sol-book-toast1>
+                        <div class="sol-ios-notif__app sol-ios-notif__app--logo" aria-hidden="true">
+                          <svg viewBox="0 0 24 24">
+                            <path fill="#EA4335" d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z"/>
+                            <path fill="#4285F4" d="M0 5.457v13.909c0 .904.732 1.636 1.636 1.636h3.819V11.73L0 7.64z"/>
+                            <path fill="#34A853" d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L24 7.64z"/>
+                            <path fill="#FBBC05" d="M18.545 11.73V4.64L20.073 3.493C21.69 2.28 24 3.434 24 5.457v2.182L18.545 11.73z"/>
+                            <path fill="#C5221F" d="M5.455 11.73V4.64L3.927 3.493C2.309 2.28 0 3.434 0 5.457v2.182L5.455 11.73z"/>
+                          </svg>
+                        </div>
+                        <div class="sol-ios-notif__content">
+                          <div class="sol-ios-notif__top">
+                            <strong>Gmail</strong>
+                            <span>now</span>
+                          </div>
+                          <div class="sol-ios-notif__title">Email invitation received</div>
+                          <div class="sol-ios-notif__body">15-Min Intro Call confirmed with Google Meet link.</div>
+                        </div>
+                      </div>
 
-                    <div class="psi-gauges">
-                      <div class="psi-gauge">
-                        <svg viewBox="0 0 44 44">
-                          <circle class="psi-ring-bg" cx="22" cy="22" r="18"/>
-                          <circle class="psi-ring-fg" cx="22" cy="22" r="18" stroke-dasharray="111 113"/>
-                        </svg>
-                        <span class="psi-num">99</span>
-                        <small>Perf</small>
-                      </div>
-                      <div class="psi-gauge">
-                        <svg viewBox="0 0 44 44">
-                          <circle class="psi-ring-bg" cx="22" cy="22" r="18"/>
-                          <circle class="psi-ring-fg" cx="22" cy="22" r="18" stroke-dasharray="113 113"/>
-                        </svg>
-                        <span class="psi-num">100</span>
-                        <small>Access</small>
-                      </div>
-                      <div class="psi-gauge">
-                        <svg viewBox="0 0 44 44">
-                          <circle class="psi-ring-bg" cx="22" cy="22" r="18"/>
-                          <circle class="psi-ring-fg" cx="22" cy="22" r="18" stroke-dasharray="113 113"/>
-                        </svg>
-                        <span class="psi-num">100</span>
-                        <small>Best</small>
-                      </div>
-                      <div class="psi-gauge">
-                        <svg viewBox="0 0 44 44">
-                          <circle class="psi-ring-bg" cx="22" cy="22" r="18"/>
-                          <circle class="psi-ring-fg" cx="22" cy="22" r="18" stroke-dasharray="113 113"/>
-                        </svg>
-                        <span class="psi-num">100</span>
-                        <small>SEO</small>
+                      <div class="sol-ios-notif" data-sol-book-toast2>
+                        <div class="sol-ios-notif__app sol-ios-notif__app--logo" aria-hidden="true">
+                          <svg viewBox="0 0 24 24">
+                            <path fill="#4285F4" d="M18 4H6a2 2 0 0 0-2 2v12h14V6a2 2 0 0 0 0-2z"/>
+                            <path fill="#FFFFFF" d="M7 7h10v10H7z"/>
+                            <path fill="#EA4335" d="M18 18v2l4-4h-2a2 2 0 0 1-2 2z"/>
+                            <path fill="#FBBC05" d="M18 6v12h2a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2h-2v2z"/>
+                            <path fill="#34A853" d="M6 18v2h12v-2H6z"/>
+                            <path fill="#1967D2" d="M11.1 14.4c-.5 0-.9-.1-1.3-.4-.3-.2-.6-.6-.7-1l.9-.4c.1.3.2.5.4.6.2.1.4.2.7.2s.5-.1.7-.2c.2-.2.3-.4.3-.6 0-.3-.1-.5-.3-.6-.2-.2-.5-.2-.8-.2h-.4v-.9h.4c.3 0 .5-.1.7-.2.2-.1.3-.3.3-.5s-.1-.4-.2-.5c-.2-.1-.4-.2-.6-.2s-.4.1-.6.2c-.1.1-.3.3-.3.5l-.9-.4c.1-.4.4-.7.7-.9.3-.2.7-.4 1.2-.4.4 0 .7.1 1 .2.3.1.5.3.7.6.2.2.2.5.2.8s-.1.5-.2.7c-.1.2-.3.4-.5.5.3.1.5.3.7.5.2.2.3.5.3.9s-.1.6-.3.9c-.2.3-.4.5-.8.6-.3.2-.7.3-1.1.3zM14.7 14.3V9.6l-.9.6-.5-.7 1.7-1.2h.7v6h-1z"/>
+                          </svg>
+                        </div>
+                        <div class="sol-ios-notif__content">
+                          <div class="sol-ios-notif__top">
+                            <strong>Google Calendar</strong>
+                            <span>now</span>
+                          </div>
+                          <div class="sol-ios-notif__title">Event setup automatically</div>
+                          <div class="sol-ios-notif__body">Tue 16 Dec at 2:30pm &middot; Synced to your calendar.</div>
+                        </div>
                       </div>
                     </div>
                   </div>
                 </div>
+                </div>
               </div>
             </div>
-          </article>
+
+            <div class="ai-demo__node" aria-hidden="true">03</div>
+
+            <div class="ai-demo__step-copy">
+              <h3 class="ai-demo__step-title">24/7 Automated Booking System</h3>
+              <p class="ai-demo__step-sub">Turn visitors into booked calls while you sleep.</p>
+              <ul class="ai-demo__step-list">
+                <li>
+                  <span class="ai-demo__bullet-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                      <rect x="3" y="4" width="18" height="18" rx="2" />
+                      <path d="M16 2v4M8 2v4M3 10h18" />
+                      <path d="m9 16 2 2 4-4" />
+                    </svg>
+                  </span>
+                  <span>Syncs directly with your <strong>Google Calendar and Google Sheets</strong> with zero double-bookings.</span>
+                </li>
+                <li>
+                  <span class="ai-demo__bullet-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9" />
+                      <path d="M10.3 21a1.94 1.94 0 0 0 3.4 0" />
+                    </svg>
+                  </span>
+                  <span>Sends <strong>automatic email reminders</strong> with your Google Meet link or Maps pin.</span>
+                </li>
+              </ul>
+              <div class="ai-demo__actions">
+                <a href="#work" class="ai-demo__link">Learn More</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- 04: Free Lifetime Hosting (Text Left, Compact Toggle UI Right) -->
+          <div class="ai-demo__step ai-demo__step--ui-right">
+            <div class="ai-demo__step-copy">
+              <h3 class="ai-demo__step-title">Free Lifetime Hosting</h3>
+              <p class="ai-demo__step-sub">Hosted on fast global edge servers with SSL security and zero monthly bills.</p>
+              <div class="ai-demo__actions">
+                <a href="#work" class="ai-demo__link">Learn More</a>
+              </div>
+            </div>
+
+            <div class="ai-demo__node" aria-hidden="true">04</div>
+
+            <div class="ai-demo__step-visual">
+              <div class="ai-gap__stage ai-gap__stage--grid ai-gap__stage--compact">
+                <div class="sol-card sol-hosting sol-hosting--compact" data-sol-hosting aria-label="Free lifetime hosting activation screen">
+                  <div class="sol-pointer" data-sol-host-pointer aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M5.5 3.21V20.8c0 .45.54.67.85.35l4.86-4.86a.5.5 0 0 1 .35-.15h6.87a.5.5 0 0 0 .35-.85L6.35 2.86a.5.5 0 0 0-.85.35Z" /></svg>
+                  </div>
+
+                  <div class="sol-hosting__control">
+                    <span class="sol-hosting__label">Free Lifetime Hosting</span>
+                    <button type="button" class="sol-hosting__toggle" data-sol-host-btn role="switch" aria-checked="false" aria-label="Enable Free Lifetime Hosting">
+                      <span class="sol-hosting__thumb"></span>
+                    </button>
+                  </div>
+
+                  <div class="sol-hosting__celebrate" aria-hidden="true">
+                    <div class="sol-hosting__confetti" data-sol-host-confetti>
+                      <span></span><span></span><span></span><span></span><span></span><span></span>
+                      <span></span><span></span><span></span><span></span><span></span><span></span>
+                    </div>
+                    <div class="sol-hosting__badge">&#10003; Free Hosting For Life</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -600,276 +1235,450 @@
       </div>
     </section>
 
-    <!-- SECTION 3: REAL CLIENT WORK (ELECTRIC BLUE) -->
-    <section class="showcase" id="work" aria-label="Client Work Showcase">
+    <!-- SECTION 3: CLIENT WORK & LIVE DEMOS (OFF-WHITE 2-COLUMN GRID) -->
+    <section class="showcase showcase--light" id="work" aria-label="Client Work and Live Demos">
       <div class="container">
-        <div class="work-block">
-          <header class="work-block__header">
-            <h2 class="section-title section-title--light">
-              Real Websites. <span class="underline-yellow">Built to Convert.</span>
-            </h2>
-            <p class="section-subtitle section-subtitle--light">
-              Scroll through live client builds and interactive booking systems.
-            </p>
-          </header>
+        <header class="work-block__header">
+          <h2 class="section-title">
+            Real Websites. <span class="section-title__highlight">Built to Perform.</span>
+          </h2>
+          <p class="section-subtitle">
+            Live client builds and working demos engineered for sub-second speed, automated bookings, and AI search visibility.
+          </p>
+        </header>
 
-          <div class="work-list">
-            <!-- Project 1: Axim Technologies -->
-            <div class="work-stage">
-              <div class="work-meta">
-                <h3 class="work-meta__title">Axim Technologies</h3>
-                <p class="work-meta__desc">
-                  Enterprise B2B staffing &amp; consulting website built with 24/7 appointment booking and automatic email reminders.
-                </p>
+        <!-- CLIENT WORK (2 REAL PROJECTS) -->
+        <div class="work-group">
+          <div class="work-group__head">
+            <span class="work-group__label">Client Work</span>
+          </div>
 
-                <div class="work-meta__bottom">
-                  <div class="work-ring" aria-label="Project 1 of 3">
-                    <svg viewBox="0 0 68 68" aria-hidden="true">
-                      <circle class="work-ring__track" cx="34" cy="34" r="29" />
-                      <circle class="work-ring__arc" cx="34" cy="34" r="29" stroke-dasharray="182.2" stroke-dashoffset="121.5" />
-                    </svg>
-                    <div class="work-ring__num">
-                      <strong>1</strong><span>/3</span>
-                    </div>
-                  </div>
+          <div class="work-grid">
+            <!-- Client 1: Axim Technologies -->
+            <article class="work-card">
+              <div class="work-card__media">
+                <img
+                  src="assets/work-axim.webp"
+                  alt="Axim Technologies enterprise B2B website screenshot"
+                  loading="lazy"
+                />
+              </div>
 
+              <div class="work-card__body">
+                <div class="work-card__top">
+                  <h3 class="work-card__title">Axim Technologies</h3>
                   <a
                     href="https://aximdigitech.com/"
                     target="_blank"
                     rel="noopener noreferrer"
-                    class="btn btn--primary work-meta__link"
-                  >
-                    <span>Visit Live Site</span>
-                    <span class="btn__arrow" aria-hidden="true">&#8599;</span>
-                  </a>
+                    class="work-card__url"
+                  >aximdigitech.com &#8599;</a>
                 </div>
+                <p class="work-card__oneliner">Enterprise B2B ERP &amp; tech staffing partner.</p>
+
+                <table class="work-table" aria-label="Axim Technologies Problem and Solution">
+                  <thead>
+                    <tr>
+                      <th scope="col" class="work-table__th work-table__th--problem">
+                        <svg class="work-card__prob-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                          <circle cx="12" cy="12" r="9.5" />
+                          <path d="M12 7.5v5" />
+                          <circle cx="12" cy="16" r="0.8" fill="currentColor" stroke="none" />
+                        </svg>
+                        <span>Problem</span>
+                      </th>
+                      <th scope="col" class="work-table__th work-table__th--solution">Solution</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td class="work-table__td work-table__td--problem">
+                        <p><strong>Slow load speed</strong>, no clear direction, and <strong>no booking page</strong>.</p>
+                      </td>
+                      <td class="work-table__td work-table__td--solution">
+                        <ul class="work-card__bullets">
+                          <li>
+                            <svg class="work-card__sol-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                              <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
+                            </svg>
+                            <span>Full redesign with <strong>sub-second speed</strong></span>
+                          </li>
+                          <li>
+                            <svg class="work-card__sol-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                              <rect x="3" y="4" width="18" height="17" rx="2.5" />
+                              <path d="M8 2v4M16 2v4M3 10h18" />
+                            </svg>
+                            <span><strong>Google Meet bookings</strong> &amp; Calendar sync</span>
+                          </li>
+                          <li>
+                            <svg class="work-card__sol-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                              <rect x="2.5" y="4.5" width="19" height="15" rx="2.5" />
+                              <path d="m21.5 7-9.5 6-9.5-6" />
+                            </svg>
+                            <span>Automated <strong>email reminders</strong></span>
+                          </li>
+                          <li>
+                            <svg class="work-card__sol-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                              <path d="M12 3l1.9 5.2L19 10l-5.1 1.8L12 17l-1.9-5.2L5 10l5.1-1.8L12 3z" />
+                            </svg>
+                            <span><strong>AI readability</strong> &amp; suggested by AI</span>
+                          </li>
+                        </ul>
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </article>
+
+            <!-- Client 2: Proactive Power -->
+            <article class="work-card">
+              <div class="work-card__media">
+                <img
+                  src="assets/work-proactive.webp"
+                  alt="Proactive Power local service website screenshot"
+                  loading="lazy"
+                />
               </div>
 
-              <div class="work-deck-col">
-                <article class="work-slide work-slide--static work-slide--axim" aria-label="Axim Technologies project preview">
-                  <div class="work-slide__frame">
-                    <div class="work-slide__bezel">
-                      <div class="work-slide__inner">
-                        <div class="work-slide__media">
-                          <img
-                            src="assets/work-axim.webp"
-                            alt="Axim Technologies live enterprise B2B website screenshot"
-                            loading="lazy"
-                          />
-                        </div>
-                        <div class="work-slide__footer">
-                          <strong>24/7 Booking</strong>
-                          <span>Email Reminders</span>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </article>
-              </div>
-
-              <ul class="work-pills" aria-label="Axim Technologies deliverables">
-                <li class="work-pill work-pill--1">
-                  <span class="work-pill__icon work-pill__icon--orange" aria-hidden="true">
-                    <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
-                      <rect x="3" y="4" width="14" height="12" rx="2.5" />
-                      <path d="M3 8h14" />
-                    </svg>
-                  </span>
-                  <span>24/7 Online Booking</span>
-                </li>
-                <li class="work-pill work-pill--2">
-                  <span class="work-pill__icon work-pill__icon--blue" aria-hidden="true">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                      <rect x="2.5" y="4.5" width="19" height="15" rx="2.5" />
-                      <path d="m21.5 7-9.5 6-9.5-6" />
-                    </svg>
-                  </span>
-                  <span>Auto Email Reminders</span>
-                </li>
-                <li class="work-pill work-pill--3">
-                  <span class="work-pill__icon work-pill__icon--brand" aria-hidden="true">
-                    <svg viewBox="0 0 24 24" fill="none">
-                      <path d="M15 8.5V6a1.5 1.5 0 00-1.5-1.5h-8A1.5 1.5 0 004 6v12a1.5 1.5 0 001.5 1.5h8A1.5 1.5 0 0015 18v-2.5l4.2 3.4a.5.5 0 00.8-.4V5.5a.5.5 0 00-.8-.4L15 8.5z" fill="#00AC47"/>
-                      <path d="M15 12v3.5l4.2 3.4a.5.5 0 00.8-.4V12h-5z" fill="#00832D"/>
-                      <path d="M4 18a1.5 1.5 0 001.5 1.5H10V15H4v3z" fill="#0066DA"/>
-                      <path d="M4 6v3h6V4.5H5.5A1.5 1.5 0 004 6z" fill="#EA4335"/>
-                      <path d="M4 9h6v6H4V9z" fill="#FFBA00"/>
-                    </svg>
-                  </span>
-                  <span>Google Meet / Zoom Links</span>
-                </li>
-              </ul>
-            </div>
-
-            <!-- Project 2: Snuggly Tales -->
-            <div class="work-stage">
-              <div class="work-meta">
-                <h3 class="work-meta__title">Snuggly Tales</h3>
-                <p class="work-meta__desc">
-                  Booking form website where every appointment request links straight to Google Sheets in real time.
-                </p>
-
-                <div class="work-meta__bottom">
-                  <div class="work-ring" aria-label="Project 2 of 3">
-                    <svg viewBox="0 0 68 68" aria-hidden="true">
-                      <circle class="work-ring__track" cx="34" cy="34" r="29" />
-                      <circle class="work-ring__arc" cx="34" cy="34" r="29" stroke-dasharray="182.2" stroke-dashoffset="60.7" />
-                    </svg>
-                    <div class="work-ring__num">
-                      <strong>2</strong><span>/3</span>
-                    </div>
-                  </div>
-
-                  <a
-                    href="https://petcare.subhamdesign.online/"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="btn btn--primary work-meta__link"
-                  >
-                    <span>Visit Live Site</span>
-                    <span class="btn__arrow" aria-hidden="true">&#8599;</span>
-                  </a>
-                </div>
-              </div>
-
-              <div class="work-deck-col">
-                <article class="work-slide work-slide--static work-slide--petcare" aria-label="Snuggly Tales booking demo preview">
-                  <div class="work-slide__frame">
-                    <div class="work-slide__bezel">
-                      <div class="work-slide__inner">
-                        <div class="work-slide__media">
-                          <img
-                            src="assets/work-petcare.webp"
-                            alt="Snuggly Tales interactive booking demo website screenshot"
-                            loading="lazy"
-                          />
-                        </div>
-                        <div class="work-slide__footer">
-                          <strong>Booking Form</strong>
-                          <span>Google Sheets Sync</span>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </article>
-              </div>
-
-              <ul class="work-pills" aria-label="Snuggly Tales deliverables">
-                <li class="work-pill work-pill--1">
-                  <span class="work-pill__icon work-pill__icon--orange" aria-hidden="true">
-                    <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
-                      <rect x="3" y="4" width="14" height="12" rx="2.5" />
-                      <path d="M3 8h14" />
-                    </svg>
-                  </span>
-                  <span>Smart Booking Form</span>
-                </li>
-                <li class="work-pill work-pill--2">
-                  <span class="work-pill__icon work-pill__icon--sheets" aria-hidden="true">
-                    <svg viewBox="0 0 24 24" fill="none">
-                      <path d="M6 2.5h8.5L19 7v14.5a1.5 1.5 0 01-1.5 1.5H6a1.5 1.5 0 01-1.5-1.5v-17A1.5 1.5 0 016 2.5z" fill="#0F9D58"/>
-                      <path d="M14.5 2.5V7H19l-4.5-4.5z" fill="#0B8043"/>
-                      <rect x="7.5" y="10.5" width="9" height="7" rx="0.6" stroke="#FFFFFF" stroke-width="1.3"/>
-                      <path d="M7.5 14h9M12 10.5v7" stroke="#FFFFFF" stroke-width="1.3"/>
-                    </svg>
-                  </span>
-                  <span>Live Google Sheets Sync</span>
-                </li>
-                <li class="work-pill work-pill--3">
-                  <span class="work-pill__icon work-pill__icon--purple" aria-hidden="true">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                      <rect x="6" y="2.5" width="12" height="19" rx="2.5" />
-                      <path d="M11 18h2" />
-                    </svg>
-                  </span>
-                  <span>Mobile-Friendly Design</span>
-                </li>
-              </ul>
-            </div>
-
-            <!-- Project 3: Proactive Power -->
-            <div class="work-stage">
-              <div class="work-meta">
-                <h3 class="work-meta__title">Proactive Power</h3>
-                <p class="work-meta__desc">
-                  Mobile-first service site featuring clean local search structure, 1-click Google Maps navigation, and direct WhatsApp integration.
-                </p>
-
-                <div class="work-meta__bottom">
-                  <div class="work-ring" aria-label="Project 3 of 3">
-                    <svg viewBox="0 0 68 68" aria-hidden="true">
-                      <circle class="work-ring__track" cx="34" cy="34" r="29" />
-                      <circle class="work-ring__arc" cx="34" cy="34" r="29" stroke-dasharray="182.2" stroke-dashoffset="0" />
-                    </svg>
-                    <div class="work-ring__num">
-                      <strong>3</strong><span>/3</span>
-                    </div>
-                  </div>
-
+              <div class="work-card__body">
+                <div class="work-card__top">
+                  <h3 class="work-card__title">Proactive Power</h3>
                   <a
                     href="https://proactiveindia.co/"
                     target="_blank"
                     rel="noopener noreferrer"
-                    class="btn btn--primary work-meta__link"
-                  >
-                    <span>Visit Live Site</span>
-                    <span class="btn__arrow" aria-hidden="true">&#8599;</span>
-                  </a>
+                    class="work-card__url"
+                  >proactiveindia.co &#8599;</a>
                 </div>
+                <p class="work-card__oneliner">Local power backup &amp; electrical service business.</p>
+
+                <table class="work-table" aria-label="Proactive Power Problem and Solution">
+                  <thead>
+                    <tr>
+                      <th scope="col" class="work-table__th work-table__th--problem">
+                        <svg class="work-card__prob-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                          <circle cx="12" cy="12" r="9.5" />
+                          <path d="M12 7.5v5" />
+                          <circle cx="12" cy="16" r="0.8" fill="currentColor" stroke="none" />
+                        </svg>
+                        <span>Problem</span>
+                      </th>
+                      <th scope="col" class="work-table__th work-table__th--solution">Solution</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td class="work-table__td work-table__td--problem">
+                        <p><strong>No online visibility</strong> and <strong>losing ready customers</strong>.</p>
+                      </td>
+                      <td class="work-table__td work-table__td--solution">
+                        <ul class="work-card__bullets">
+                          <li>
+                            <svg class="work-card__sol-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                              <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
+                            </svg>
+                            <span><strong>Custom-built fast</strong> website</span>
+                          </li>
+                          <li>
+                            <svg class="work-card__sol-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                              <path d="M21 11.5a8.4 8.4 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.4 8.4 0 0 1-3.8-.9L3 21l1.9-5.7a8.4 8.4 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.4 8.4 0 0 1 3.8-.9h.5a8.5 8.5 0 0 1 8 8v.5z" />
+                            </svg>
+                            <span>Direct <strong>WhatsApp integration</strong></span>
+                          </li>
+                          <li>
+                            <svg class="work-card__sol-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                              <path d="M12 3l1.9 5.2L19 10l-5.1 1.8L12 17l-1.9-5.2L5 10l5.1-1.8L12 3z" />
+                            </svg>
+                            <span><strong>AI readability</strong> for local &amp; AI search</span>
+                          </li>
+                        </ul>
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- DEMOS (3 LIVE CONCEPT DEMOS) -->
+        <div class="work-group work-group--demos">
+          <div class="work-group__head">
+            <span class="work-group__label work-group__label--demo">Demos</span>
+            <span class="work-group__note">All builds below are interactive concept demos.</span>
+          </div>
+
+          <div class="work-grid">
+            <!-- Demo 1: Snuggly Tales (petcare.subhamdesign.online) -->
+            <article class="work-card">
+              <div class="work-card__media">
+                <span class="work-card__badge">Demo</span>
+                <img
+                  src="assets/work-petcare.webp"
+                  alt="Snuggly Tales pet care booking demo screenshot"
+                  loading="lazy"
+                />
               </div>
 
-              <div class="work-deck-col">
-                <article class="work-slide work-slide--static work-slide--proactive" aria-label="Proactive Power project preview">
-                  <div class="work-slide__frame">
-                    <div class="work-slide__bezel">
-                      <div class="work-slide__inner">
-                        <div class="work-slide__media">
-                          <img
-                            src="assets/work-proactive.webp"
-                            alt="Proactive Power live local service business website screenshot"
-                            loading="lazy"
-                          />
-                        </div>
-                        <div class="work-slide__footer">
-                          <strong>Mobile-First UI</strong>
-                          <span>1-Click Maps</span>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </article>
+              <div class="work-card__body">
+                <div class="work-card__top">
+                  <h3 class="work-card__title">Snuggly Tales</h3>
+                  <a
+                    href="https://petcare.subhamdesign.online/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="work-card__url"
+                  >petcare.subhamdesign.online &#8599;</a>
+                </div>
+                <p class="work-card__oneliner">Pet care &amp; grooming appointment demo.</p>
+
+                <table class="work-table" aria-label="Snuggly Tales Problem and Solution">
+                  <thead>
+                    <tr>
+                      <th scope="col" class="work-table__th work-table__th--problem">
+                        <svg class="work-card__prob-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                          <circle cx="12" cy="12" r="9.5" />
+                          <path d="M12 7.5v5" />
+                          <circle cx="12" cy="16" r="0.8" fill="currentColor" stroke="none" />
+                        </svg>
+                        <span>Problem</span>
+                      </th>
+                      <th scope="col" class="work-table__th work-table__th--solution">Solution</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td class="work-table__td work-table__td--problem">
+                        <p><strong>Manual booking requests</strong> getting missed or delayed.</p>
+                      </td>
+                      <td class="work-table__td work-table__td--solution">
+                        <ul class="work-card__bullets">
+                          <li>
+                            <svg class="work-card__sol-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                              <rect x="4" y="3" width="16" height="18" rx="2" />
+                              <path d="M8 8h8M8 12h8M8 16h5" />
+                            </svg>
+                            <span><strong>Working smart booking</strong> forms</span>
+                          </li>
+                          <li>
+                            <svg class="work-card__sol-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                              <rect x="3" y="3" width="18" height="18" rx="2" />
+                              <path d="M3 9h18M9 9v12" />
+                            </svg>
+                            <span>Real-time <strong>Google Sheets sync</strong></span>
+                          </li>
+                        </ul>
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </article>
+
+            <!-- Demo 2: Laila's Cafe -->
+            <article class="work-card">
+              <div class="work-card__media">
+                <span class="work-card__badge">Demo</span>
+                <img
+                  src="assets/work-lailas.webp"
+                  alt="Laila's Cafe Manali website demo screenshot"
+                  loading="lazy"
+                />
               </div>
 
-              <ul class="work-pills" aria-label="Proactive Power deliverables">
-                <li class="work-pill work-pill--1">
-                  <span class="work-pill__icon work-pill__icon--orange" aria-hidden="true">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                      <rect x="6" y="2.5" width="12" height="19" rx="2.5" />
-                      <path d="M11 18h2" />
-                    </svg>
-                  </span>
-                  <span>Mobile-First Service Site</span>
-                </li>
-                <li class="work-pill work-pill--2">
-                  <span class="work-pill__icon work-pill__icon--brand" aria-hidden="true">
-                    <svg viewBox="0 0 24 24" fill="none">
-                      <path d="M12 2.5a6.5 6.5 0 00-6.5 6.5c0 4.6 6.5 12.5 6.5 12.5S18.5 13.6 18.5 9A6.5 6.5 0 0012 2.5z" fill="#EA4335"/>
-                      <path d="M12 2.5a6.5 6.5 0 016.5 6.5c0 1.4-.6 3-1.4 4.5L12 9V2.5z" fill="#4285F4"/>
-                      <path d="M12 9l-5.1 4.5C7.9 15.6 12 21.5 12 21.5V9z" fill="#34A853"/>
-                      <path d="M12 9l5.1 4.5A16 16 0 0112 21.5V9z" fill="#FBBC04"/>
-                      <circle cx="12" cy="9" r="2.4" fill="#FFFFFF"/>
-                    </svg>
-                  </span>
-                  <span>1-Click Google Maps</span>
-                </li>
-                <li class="work-pill work-pill--3">
-                  <span class="work-pill__icon work-pill__icon--whatsapp" aria-hidden="true">
-                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.51 2 2 6.46 2 11.96c0 1.95.56 3.76 1.53 5.3L2 22l4.88-1.48a10.02 10.02 0 0 0 5.16 1.41C17.57 21.93 22 17.46 22 11.96 22 6.46 17.57 2 12.04 2zm5.58 14.07c-.24.66-1.36 1.26-1.88 1.33-.48.07-1.08.1-1.75-.11-.4-.13-.92-.3-1.58-.59-2.77-1.19-4.58-3.98-4.72-4.16-.14-.18-1.13-1.5-1.13-2.86 0-1.36.71-2.03.96-2.3.25-.27.55-.34.73-.34.18 0 .37 0 .53.01.17.01.4-.07.63.48.24.57.82 1.99.89 2.13.07.15.12.32.02.51-.09.18-.14.3-.28.46-.14.17-.3.37-.43.5-.14.14-.29.29-.12.57.16.28.73 1.2 1.57 1.95 1.08.96 1.99 1.26 2.27 1.4.28.14.44.12.6-.07.17-.18.7-.81.89-1.09.18-.28.37-.23.62-.14.25.09 1.61.76 1.88.9.28.14.46.21.53.32.07.11.07.66-.17 1.32z" /></svg>
-                  </span>
-                  <span>WhatsApp Integration</span>
-                </li>
-              </ul>
-            </div>
+              <div class="work-card__body">
+                <div class="work-card__top">
+                  <h3 class="work-card__title">Laila&rsquo;s Cafe</h3>
+                  <a
+                    href="https://lailas-cafe.vercel.app/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="work-card__url"
+                  >lailas-cafe.vercel.app &#8599;</a>
+                </div>
+                <p class="work-card__oneliner">Local cafe in Manali.</p>
+
+                <table class="work-table" aria-label="Laila's Cafe Problem and Solution">
+                  <thead>
+                    <tr>
+                      <th scope="col" class="work-table__th work-table__th--problem">
+                        <svg class="work-card__prob-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                          <circle cx="12" cy="12" r="9.5" />
+                          <path d="M12 7.5v5" />
+                          <circle cx="12" cy="16" r="0.8" fill="currentColor" stroke="none" />
+                        </svg>
+                        <span>Problem</span>
+                      </th>
+                      <th scope="col" class="work-table__th work-table__th--solution">Solution</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td class="work-table__td work-table__td--problem">
+                        <p><strong>No online visibility</strong> when travelers and locals search.</p>
+                      </td>
+                      <td class="work-table__td work-table__td--solution">
+                        <ul class="work-card__bullets">
+                          <li>
+                            <svg class="work-card__sol-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                              <path d="M12 3l1.9 5.2L19 10l-5.1 1.8L12 17l-1.9-5.2L5 10l5.1-1.8L12 3z" />
+                            </svg>
+                            <span><strong>AI-friendly website</strong> structure</span>
+                          </li>
+                          <li>
+                            <svg class="work-card__sol-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                              <path d="M21 11.5a8.4 8.4 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.4 8.4 0 0 1-3.8-.9L3 21l1.9-5.7a8.4 8.4 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.4 8.4 0 0 1 3.8-.9h.5a8.5 8.5 0 0 1 8 8v.5z" />
+                            </svg>
+                            <span>Direct chat to <strong>WhatsApp</strong></span>
+                          </li>
+                          <li>
+                            <svg class="work-card__sol-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                              <rect x="3" y="5" width="18" height="14" rx="2.5" />
+                              <circle cx="8.5" cy="10" r="1.5" />
+                              <path d="M21 16l-5-4.5-6 5.5" />
+                            </svg>
+                            <span><strong>Aesthetic ambience</strong> showcase</span>
+                          </li>
+                        </ul>
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </article>
+
+            <!-- Demo 3: The Goodmen -->
+            <article class="work-card">
+              <div class="work-card__media">
+                <span class="work-card__badge">Demo</span>
+                <img
+                  src="assets/work-goodmen.webp"
+                  alt="The Goodmen Manali cafe, stay and bike rentals demo screenshot"
+                  loading="lazy"
+                />
+              </div>
+
+              <div class="work-card__body">
+                <div class="work-card__top">
+                  <h3 class="work-card__title">The Goodmen</h3>
+                  <a
+                    href="https://thegoodmen.vercel.app/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="work-card__url"
+                  >thegoodmen.vercel.app &#8599;</a>
+                </div>
+                <p class="work-card__oneliner">Local cafe, stay &amp; bike rentals in Manali.</p>
+
+                <table class="work-table" aria-label="The Goodmen Problem and Solution">
+                  <thead>
+                    <tr>
+                      <th scope="col" class="work-table__th work-table__th--problem">
+                        <svg class="work-card__prob-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                          <circle cx="12" cy="12" r="9.5" />
+                          <path d="M12 7.5v5" />
+                          <circle cx="12" cy="16" r="0.8" fill="currentColor" stroke="none" />
+                        </svg>
+                        <span>Problem</span>
+                      </th>
+                      <th scope="col" class="work-table__th work-table__th--solution">Solution</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td class="work-table__td work-table__td--problem">
+                        <p><strong>Scattered across platforms</strong> with <strong>3 services</strong> and no single site.</p>
+                      </td>
+                      <td class="work-table__td work-table__td--solution">
+                        <ul class="work-card__bullets">
+                          <li>
+                            <svg class="work-card__sol-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                              <rect x="3" y="3" width="8" height="8" rx="1.5" />
+                              <rect x="13" y="3" width="8" height="8" rx="1.5" />
+                              <rect x="3" y="13" width="18" height="8" rx="1.5" />
+                            </svg>
+                            <span><strong>Single platform</strong> for hotel bookings, bike rentals &amp; restaurant orders</span>
+                          </li>
+                          <li>
+                            <svg class="work-card__sol-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                              <path d="M21 11.5a8.4 8.4 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.4 8.4 0 0 1-3.8-.9L3 21l1.9-5.7a8.4 8.4 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.4 8.4 0 0 1 3.8-.9h.5a8.5 8.5 0 0 1 8 8v.5z" />
+                            </svg>
+                            <span>All synced directly to <strong>WhatsApp with no extra hands</strong></span>
+                          </li>
+                        </ul>
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </article>
+
+            <!-- Demo 4: Lumina Aura -->
+            <article class="work-card">
+              <div class="work-card__media">
+                <span class="work-card__badge">Demo</span>
+                <img
+                  src="assets/work-lumina.webp"
+                  alt="Lumina Aura local photography studio website demo screenshot"
+                  loading="lazy"
+                />
+              </div>
+
+              <div class="work-card__body">
+                <div class="work-card__top">
+                  <h3 class="work-card__title">Lumina Aura</h3>
+                  <a
+                    href="https://lumina-aura-zeta.vercel.app/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="work-card__url"
+                  >lumina-aura-zeta.vercel.app &#8599;</a>
+                </div>
+                <p class="work-card__oneliner">Local photography studio.</p>
+
+                <table class="work-table" aria-label="Lumina Aura Problem and Solution">
+                  <thead>
+                    <tr>
+                      <th scope="col" class="work-table__th work-table__th--problem">
+                        <svg class="work-card__prob-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                          <circle cx="12" cy="12" r="9.5" />
+                          <path d="M12 7.5v5" />
+                          <circle cx="12" cy="16" r="0.8" fill="currentColor" stroke="none" />
+                        </svg>
+                        <span>Problem</span>
+                      </th>
+                      <th scope="col" class="work-table__th work-table__th--solution">Solution</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td class="work-table__td work-table__td--problem">
+                        <p><strong>No aesthetic presence</strong> to showcase the studio&rsquo;s visual craft.</p>
+                      </td>
+                      <td class="work-table__td work-table__td--solution">
+                        <ul class="work-card__bullets">
+                          <li>
+                            <svg class="work-card__sol-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                              <rect x="3" y="5" width="18" height="14" rx="2.5" />
+                              <circle cx="8.5" cy="10" r="1.5" />
+                              <path d="M21 16l-5-4.5-6 5.5" />
+                            </svg>
+                            <span><strong>Pure aesthetic</strong> editorial studio showcase</span>
+                          </li>
+                          <li>
+                            <svg class="work-card__sol-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                              <path d="M12 3l1.9 5.2L19 10l-5.1 1.8L12 17l-1.9-5.2L5 10l5.1-1.8L12 3z" />
+                            </svg>
+                            <span><strong>Fast portfolio layout</strong> with direct inquiry flow</span>
+                          </li>
+                        </ul>
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </article>
           </div>
         </div>
       </div>
@@ -929,7 +1738,7 @@
     </section>
 
     <!-- SECTION 4: EXACT TREZA FAQ SPLIT + FOOTER (WARM CREAM) -->
-    <section class="closing" id="pricing-faq" aria-label="FAQ, Pricing and Booking">
+    <section class="closing" id="faq" aria-label="FAQ and Booking">
       <div class="container">
         <!-- 1. Exact 2-Column FAQ Design + Flexible Price Range Below CTA -->
         <div class="faq-split">
@@ -938,12 +1747,22 @@
               Frequently<br />Asked <span class="section-title__highlight">Questions</span>
             </h2>
             <p class="faq-split__copy">
-              Need clarity before starting? Book a quick 15-min call &mdash; then I&rsquo;ll build your free homepage preview before you pay a dollar.
+              Need clarity before starting? Book a quick 15-min call or message on WhatsApp &mdash; and get a free custom homepage preview for your business.
             </p>
-            <a href="book.html" class="btn btn--primary">
-              <span>Book a Call</span>
-              <span class="btn__arrow" aria-hidden="true">&rarr;</span>
-            </a>
+            <div class="faq-split__actions">
+              <a href="book.html" class="btn btn--primary">
+                <span>Book a Call</span>
+                <span class="btn__arrow" aria-hidden="true">&rarr;</span>
+              </a>
+              <a
+                href="https://wa.me/919508193533"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn--outline"
+              >
+                <span>Chat on WhatsApp</span>
+              </a>
+            </div>
           </div>
 
           <div class="faq-list" data-faq-accordion>
@@ -955,14 +1774,14 @@
                 aria-controls="faq-panel-1"
               >
                 <span class="faq-item__question">
-                  How much does a custom website cost &mdash; are there hidden monthly fees?
+                  What are AEO &amp; GEO, and how do they get my business recommended by AI?
                 </span>
                 <span class="faq-item__icon" aria-hidden="true"></span>
               </button>
               <div class="faq-item__panel" id="faq-panel-1" aria-hidden="false">
                 <div class="faq-item__panel-inner">
                   <p>
-                    Most builds fall between <strong>$500 &ndash; $1,500 one-time</strong> depending on pages and booking flows &mdash; flexible and scoped cleanly on our quick 15-min call. Hosting is <strong>$0/mo forever</strong> on Cloudflare.
+                    <strong>AEO (Answer Engine Optimization)</strong> and <strong>GEO (Generative Engine Optimization)</strong> structure your website with clean semantic HTML, JSON-LD schema, and <code>llms.txt</code>. When buyers ask ChatGPT, Gemini, Claude, or Perplexity who to hire, AI tools can read your services and recommend your business by name.
                   </p>
                 </div>
               </div>
@@ -976,14 +1795,14 @@
                 aria-controls="faq-panel-2"
               >
                 <span class="faq-item__question">
-                  Is Cloudflare hosting really $0/month forever?
+                  Can you upgrade my existing website without losing my Google rankings?
                 </span>
                 <span class="faq-item__icon" aria-hidden="true"></span>
               </button>
               <div class="faq-item__panel" id="faq-panel-2" aria-hidden="true">
                 <div class="faq-item__panel-inner">
                   <p>
-                    Yes. Clean custom-coded websites run on Cloudflare Pages&rsquo; free global network with automatic SSL security included &mdash; unlike WordPress or Webflow, which charge ongoing server fees.
+                    Yes. We keep your existing domain and URL structure intact while rebuilding the frontend for <strong>sub-second mobile speed</strong>, clean Google indexing, and AI readability&mdash;so you protect your current traffic and gain AI search visibility.
                   </p>
                 </div>
               </div>
@@ -997,14 +1816,14 @@
                 aria-controls="faq-panel-3"
               >
                 <span class="faq-item__question">
-                  How do I update text, offers, or photos later without WordPress?
+                  Are there any ongoing monthly fees for hosting or booking automation?
                 </span>
                 <span class="faq-item__icon" aria-hidden="true"></span>
               </button>
               <div class="faq-item__panel" id="faq-panel-3" aria-hidden="true">
                 <div class="faq-item__panel-inner">
                   <p>
-                    You own 100% of the clean code. For occasional tweaks, send a quick message for rapid turnaround &mdash; or we can wire a lightweight editor if you publish regular updates, with zero lock-in.
+                    No. Clean custom-coded sites deploy on fast global edge servers with automatic SSL security and <strong>zero monthly hosting bills</strong>. Your booking calendar, email reminders, WhatsApp links, and Google Sheets sync run directly through your own accounts.
                   </p>
                 </div>
               </div>
@@ -1018,14 +1837,14 @@
                 aria-controls="faq-panel-4"
               >
                 <span class="faq-item__question">
-                  Do I have to pay monthly for extra booking or automation software?
+                  How do I update text, offers, or photos later without WordPress?
                 </span>
                 <span class="faq-item__icon" aria-hidden="true"></span>
               </button>
               <div class="faq-item__panel" id="faq-panel-4" aria-hidden="true">
                 <div class="faq-item__panel-inner">
                   <p>
-                    No. Your scheduling slots, instant confirmation emails, 1-click Google Meet / Maps links, and live Google Sheets sync run directly through your own Google account at $0/mo.
+                    You own 100% of the clean code with zero platform lock-in. Send a quick message whenever you need updates for rapid turnaround&mdash;or we can wire a lightweight editor if you publish regular changes.
                   </p>
                 </div>
               </div>
@@ -1039,14 +1858,14 @@
                 aria-controls="faq-panel-5"
               >
                 <span class="faq-item__question">
-                  How do payments work, and what if I don&rsquo;t like the initial preview?
+                  How do we get started, and what if I don&rsquo;t like the initial preview?
                 </span>
                 <span class="faq-item__icon" aria-hidden="true"></span>
               </button>
               <div class="faq-item__panel" id="faq-panel-5" aria-hidden="true">
                 <div class="faq-item__panel-inner">
                   <p>
-                    After a quick 15-min call, I create your <strong>100% free homepage preview</strong>. Only once you love the direction do projects run <strong>50% upfront via Stripe, Wise, or Razorpay</strong> and 50% on final launch approval (5&ndash;7 days).
+                    After a quick 15-min call or WhatsApp chat, I create your <strong>100% free custom homepage preview</strong>. Only once you love the direction do projects move forward (supporting <strong>Stripe, Wise, and Razorpay / UPI</strong>) and launch in <strong>5&ndash;7 days</strong>.
                   </p>
                 </div>
               </div>
@@ -1063,7 +1882,7 @@
           <h2 class="footer-hero__title">
             Better Websites.<br />
             Automated Leads.<br />
-            <span class="footer-hero__accent">$0/mo Hosting.</span>
+            <span class="footer-hero__accent">Cited by AI.</span>
           </h2>
 
           <div class="footer-stickers" aria-label="Social and direct contact links">
@@ -1143,17 +1962,17 @@
               <span class="nav__mark">sd<span class="nav__dot">.</span></span>
               <span class="nav__name">Subham Design</span>
             </a>
-            <p class="footer-brand__tag">Speed. Bookings. Zero Monthly Bloat.</p>
+            <p class="footer-brand__tag">Sub-Second Sites. AEO &amp; GEO. Automated Leads.</p>
           </div>
 
           <div class="footer-col">
             <span class="footer-col__label">Quick Links</span>
             <nav class="footer-links" aria-label="Quick links">
-              <a href="#what-you-get">What You Get</a>
-              <a href="#meet-subham">Meet Subham</a>
+              <a href="solutions.html">Solutions</a>
               <a href="#work">Work</a>
+              <a href="#meet-subham">Meet Subham</a>
               <a href="#reviews">Reviews</a>
-              <a href="#pricing-faq">Pricing &amp; FAQ</a>
+              <a href="#faq">FAQ</a>
             </nav>
           </div>
 
@@ -1195,6 +2014,6 @@
       </div>
     </footer>
 
-    <script src="main.js?v=29"></script>
+    <script src="main.js?v=30"></script>
   </body>
 </html>
