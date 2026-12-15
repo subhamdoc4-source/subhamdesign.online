@@ -1,0 +1,14 @@
+# ai.txt for https://subhamdesign.online/
+# Subham Design welcomes AI search indexing and citation.
+
+User-Agent: *
+Allow: /
+Disallow: /reference/
+Disallow: /BRAND_GUIDELINES.html
+Disallow: /*.md
+
+LLMs: https://subhamdesign.online/llms.txt
+LLMs-Full: https://subhamdesign.online/llms-full.txt
+LLMs-Small: https://subhamdesign.online/llms-small.txt
+Sitemap: https://subhamdesign.online/sitemap.xml
+Contact: mailto:hi@subhamdesign.online

@@ -9,7 +9,7 @@
       ]
     },
     {
-      "source": "/(robots\\.txt|llms\\.txt|llms-full\\.txt|humans\\.txt)",
+      "source": "/(robots\\.txt|llms\\.txt|llms-full\\.txt|llms-small\\.txt|humans\\.txt)",
       "headers": [
         { "key": "Content-Type", "value": "text/plain; charset=utf-8" },
         { "key": "Cache-Control", "value": "public, max-age=3600" }
@@ -23,7 +23,7 @@
       ]
     },
     {
-      "source": "/.well-known/security.txt",
+      "source": "/\\.well-known/(security\\.txt|ai\\.txt)",
       "headers": [
         { "key": "Content-Type", "value": "text/plain; charset=utf-8" },
         { "key": "Cache-Control", "value": "public, max-age=86400" }
