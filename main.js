@@ -283,10 +283,10 @@ document.addEventListener("DOMContentLoaded", () => {
   const typewriterElement = document.querySelector(".typewriter-text");
   if (typewriterElement) {
     const words = [
-      "Can Actually Read.",
-      "Trust & Parse.",
-      "Load Fast on Mobile.",
-      "Convert Visitors.",
+      "Be Read by AI.",
+      "Load Fast.",
+      "Book More Calls.",
+      "Win Client Trust.",
     ];
     let wordIndex = 0;
     let charIndex = words[0].length;
