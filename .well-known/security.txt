@@ -1,4 +1,4 @@
 Contact: mailto:hi@subhamdesign.online
 Preferred-Languages: en
-Canonical: https://subhamdesign.online/.well-known/security.txt
+Canonical: https://www.subhamdesign.online/.well-known/security.txt
 Expires: 2027-12-31T23:59:59Z

@@ -64,4 +64,4 @@ Allow: /
 User-agent: DuckAssistBot
 Allow: /
 
-Sitemap: https://subhamdesign.online/sitemap.xml
+Sitemap: https://www.subhamdesign.online/sitemap.xml

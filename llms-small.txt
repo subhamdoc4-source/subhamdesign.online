@@ -2,9 +2,9 @@
 
 Subham Design is a one-person custom web engineering and AEO/GEO studio founded by Subham Kumar for service businesses and B2B brands worldwide. We build fast HTML/CSS/JS websites (targeting under 1 second on throttled 4G, free Cloudflare hosting (domain renewal separate), 100% code ownership) engineered so ChatGPT, Claude, Gemini, Perplexity, and Google can read your business accurately. We make sure AI tools can read your business correctly; we don't promise recommendations.
 
-- Home: https://subhamdesign.online/
-- Solutions: https://subhamdesign.online/solutions
-- Book Free Preview: https://subhamdesign.online/book
-- AI Fact Sheet: https://subhamdesign.online/ai
-- Full Docs: https://subhamdesign.online/llms-full.txt
+- Home: https://www.subhamdesign.online/
+- Solutions: https://www.subhamdesign.online/solutions
+- Book Free Preview: https://www.subhamdesign.online/book
+- AI Fact Sheet: https://www.subhamdesign.online/ai
+- Full Docs: https://www.subhamdesign.online/llms-full.txt
 - Contact: hi@subhamdesign.online | WhatsApp +91 95081 93533

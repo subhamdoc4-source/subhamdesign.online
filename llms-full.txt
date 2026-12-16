@@ -2,7 +2,7 @@
 
 > Subham Design is a custom web engineering and AI search optimization (AEO & GEO) studio founded by Subham Kumar for service businesses, local brands, and B2B companies across India, the US, Australia, the UK, Canada, New Zealand, South Africa, and the EU.
 
-- Website: https://subhamdesign.online/
+- Website: https://www.subhamdesign.online/
 - Brand Name: Subham Design (`sd.`)
 - Founder: Subham Kumar
 - Email: hi@subhamdesign.online
