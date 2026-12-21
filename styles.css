@@ -33,6 +33,13 @@ html {
   -webkit-font-smoothing: antialiased;
 }
 
+/* 14-inch laptop proportional scale (1280px–1536px @ 125%–150% DPI) */
+@media (min-width: 1024px) and (max-width: 1560px) {
+  html {
+    font-size: 14px;
+  }
+}
+
 body {
   font-family: var(--font-sans);
   color: var(--ink-body);
