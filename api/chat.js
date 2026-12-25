@@ -1,5 +1,5 @@
 const { buildSystemPrompt } = require('./_knowledge');
-const { getCompactSlots, createBooking } = require('./_cal');
+const { getCompactSlots, createBooking, cancelBooking, rescheduleBooking } = require('./_cal');
 
 const GROQ_CHAT_URL = 'https://api.groq.com/openai/v1/chat/completions';
 
@@ -76,6 +76,58 @@ const TOOLS = [
       },
     },
   },
+  {
+    type: 'function',
+    function: {
+      name: 'cancel_booking',
+      description:
+        'Cancel an existing upcoming discovery call on Subham\'s Cal.com calendar using the attendee\'s email address.',
+      parameters: {
+        type: 'object',
+        properties: {
+          email: {
+            type: 'string',
+            description: 'Email address used when the call was booked.',
+          },
+          reason: {
+            type: 'string',
+            description: 'Optional short reason for cancellation.',
+          },
+        },
+        required: ['email'],
+      },
+    },
+  },
+  {
+    type: 'function',
+    function: {
+      name: 'reschedule_booking',
+      description:
+        'Reschedule an existing upcoming discovery call on Subham\'s Cal.com calendar to a new verified date and time (IST).',
+      parameters: {
+        type: 'object',
+        properties: {
+          email: {
+            type: 'string',
+            description: 'Email address used when the call was booked.',
+          },
+          date: {
+            type: 'string',
+            description: 'New date in YYYY-MM-DD format (e.g. "2026-12-30").',
+          },
+          time: {
+            type: 'string',
+            description: 'New time in IST (e.g. "5:00 PM").',
+          },
+          reason: {
+            type: 'string',
+            description: 'Optional short reason for rescheduling.',
+          },
+        },
+        required: ['email', 'date', 'time'],
+      },
+    },
+  },
 ];
 
 function cleanReplyText(str) {
@@ -132,6 +184,20 @@ async function executeTool(name, args) {
       name: args?.name,
       email: args?.email,
       notes: args?.notes || '',
+    });
+  }
+  if (name === 'cancel_booking') {
+    return await cancelBooking({
+      email: args?.email,
+      reason: args?.reason || '',
+    });
+  }
+  if (name === 'reschedule_booking') {
+    return await rescheduleBooking({
+      email: args?.email,
+      date: args?.date,
+      time: args?.time,
+      reason: args?.reason || '',
     });
   }
   return { ok: false, error: `Unknown tool: ${name}` };

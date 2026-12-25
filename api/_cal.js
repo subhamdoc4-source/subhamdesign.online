@@ -289,10 +289,126 @@ async function createBooking({ date, time, start, name, email, notes = '', timeZ
   };
 }
 
+async function findUpcomingBookingByEmail(email) {
+  const apiKey = getApiKey();
+  if (!apiKey) return { ok: false, error: 'CAL_API_KEY is not configured.' };
+  const cleanEmail = String(email || '').trim().toLowerCase();
+  if (!cleanEmail) return { ok: false, error: 'Email address is required to find your booking.' };
+
+  const url = `${CAL_BASE}/bookings?status=upcoming&attendeeEmail=${encodeURIComponent(cleanEmail)}`;
+  const res = await fetch(url, {
+    headers: {
+      Authorization: `Bearer ${apiKey}`,
+      'cal-api-version': '2024-08-13',
+    },
+  });
+  const data = await res.json();
+  if (!res.ok) {
+    return { ok: false, error: data?.error?.message || 'Could not look up upcoming bookings.' };
+  }
+
+  const list = Array.isArray(data?.data) ? data.data : [];
+  const match =
+    list.find((b) =>
+      Array.isArray(b.attendees) &&
+      b.attendees.some((a) => String(a.email || '').toLowerCase() === cleanEmail)
+    ) || list[0];
+
+  if (!match || !match.uid) {
+    return { ok: false, error: `No upcoming booking found for ${cleanEmail}.` };
+  }
+
+  return { ok: true, booking: match };
+}
+
+async function cancelBooking({ email, reason = 'Cancelled via Ava assistant' }) {
+  const apiKey = getApiKey();
+  if (!apiKey) return { ok: false, error: 'CAL_API_KEY is not configured.' };
+
+  const found = await findUpcomingBookingByEmail(email);
+  if (!found.ok) return found;
+
+  const uid = found.booking.uid;
+  const res = await fetch(`${CAL_BASE}/bookings/${encodeURIComponent(uid)}/cancel`, {
+    method: 'POST',
+    headers: {
+      Authorization: `Bearer ${apiKey}`,
+      'cal-api-version': '2024-08-13',
+      'Content-Type': 'application/json',
+    },
+    body: JSON.stringify({
+      cancellationReason: String(reason || 'Cancelled by attendee').slice(0, 300),
+    }),
+  });
+
+  const data = await res.json();
+  if (!res.ok) {
+    return {
+      ok: false,
+      error: data?.error?.message || data?.message || 'Could not cancel the booking right now.',
+    };
+  }
+
+  return {
+    ok: true,
+    uid,
+    status: 'cancelled',
+    email: String(email).trim(),
+    dateLabel: found.booking.start ? formatHumanDate(found.booking.start) : '',
+    timeLabel: found.booking.start ? formatHumanTime(found.booking.start) : '',
+  };
+}
+
+async function rescheduleBooking({ email, date, time, reason = 'Rescheduled via Ava assistant', timeZone = DEFAULT_TZ }) {
+  const apiKey = getApiKey();
+  if (!apiKey) return { ok: false, error: 'CAL_API_KEY is not configured.' };
+
+  const found = await findUpcomingBookingByEmail(email);
+  if (!found.ok) return found;
+
+  const resolved = await resolveSlotIso({ date, time, timeZone });
+  if (!resolved.ok) return resolved;
+
+  const uid = found.booking.uid;
+  const res = await fetch(`${CAL_BASE}/bookings/${encodeURIComponent(uid)}/reschedule`, {
+    method: 'POST',
+    headers: {
+      Authorization: `Bearer ${apiKey}`,
+      'cal-api-version': '2024-08-13',
+      'Content-Type': 'application/json',
+    },
+    body: JSON.stringify({
+      start: resolved.iso,
+      reschedulingReason: String(reason || 'Rescheduled by attendee').slice(0, 300),
+    }),
+  });
+
+  const data = await res.json();
+  if (!res.ok) {
+    return {
+      ok: false,
+      error: data?.error?.message || data?.message || 'Could not reschedule the booking.',
+    };
+  }
+
+  const updated = data?.data || data;
+  const newStart = updated?.start || resolved.iso;
+  return {
+    ok: true,
+    uid: updated?.uid || uid,
+    status: 'rescheduled',
+    email: String(email).trim(),
+    dateLabel: formatHumanDate(newStart, timeZone),
+    timeLabel: formatHumanTime(newStart, timeZone),
+  };
+}
+
 module.exports = {
   getAvailableSlots,
   getCompactSlots,
   createBooking,
+  cancelBooking,
+  rescheduleBooking,
   formatDateInIST,
   formatHumanDate,
   formatHumanTime,
